@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#a5e3bd">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="poppins-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#menu">Skip to the menu</a>
@@ -87,13 +87,13 @@
     <div class="acts mid"><a class="btn" href="https://www.ubereats.com/lk/store/dumplingslk/TJ5MIi8UVWiJhejtv5FWMg">Order on Uber Eats</a><a class="btn line" href="https://wa.me/94775432432?text=Hi%20Dumplings.lk%21">Message us on WhatsApp</a></div>
   </section>
 </main>
-<div class="run cities" role="note" aria-label="Coming soon to Negombo, Colombo, Mount Lavinia, Moratuwa, Kandy, Galle, Unawatuna, Weligama, Mirissa, Matara, Tangalle, Hikkaduwa, Bentota, Beruwala, Ella, Nuwara Eliya, Sigiriya, Dambulla, Anuradhapura, Polonnaruwa, Kurunegala, Wennappuwa, Chilaw, Kalpitiya, Jaffna, Trincomalee, Pasikudah, Batticaloa, Arugam Bay"><div class="belt" aria-hidden="true"></div></div>
+<div class="run cities" role="note" aria-label="Coming soon to Katunayake, Negombo, Colombo, Mount Lavinia, Moratuwa, Kalutara, Beruwala, Bentota, Hikkaduwa, Galle, Unawatuna, Ahangama, Weligama, Mirissa, Matara, Tangalle, Tissamaharama, Yala, Arugam Bay, Batticaloa, Pasikuda, Trincomalee, Nilaveli, Jaffna, Mannar, Anuradhapura, Polonnaruwa, Habarana, Sigiriya, Dambulla, Ella, Haputale, Nuwara Eliya, Kandy, Kurunegala, Kalpitiya, Chilaw, Wennappuwa"><div class="belt" aria-hidden="true"></div></div>
 <footer><span>Stratagem Food Solutions</span><span>Coming soon across Sri Lanka</span></footer>
 <script>
 const b=document.querySelector('.belt'),t='<span>Coming soon</span><i></i><span>Dumplings.lk</span><i></i>';
 b.innerHTML='<div>'+t.repeat(12)+'</div><div>'+t.repeat(12)+'</div>';
 const c=document.querySelector('.cities'),n=c.getAttribute('aria-label').replace('Coming soon to ','').split(', ');
-c.firstChild.innerHTML=('<div>'+n.map((x,i)=>(i%5?'':'<b>Coming soon</b><i></i>')+'<span>'+x+'</span><i></i>').join('')+'</div>').repeat(2);
+c.firstChild.innerHTML=('<div>'+n.map((x,i)=>(i%6?'':'<b>Coming soon</b><i></i>')+'<span>'+x+'</span><i></i>').join('')+'</div>').repeat(2);
 </script>
 </body>
 </html>

@@ -33,7 +33,7 @@ nav{display:flex;align-items:center;gap:26px;font-weight:500}nav a{text-decorati
 .hero img{width:100%;-webkit-mask:radial-gradient(closest-side,#000 88%,transparent);mask:radial-gradient(closest-side,#000 88%,transparent)}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
 .cities i{width:14px;height:8px;margin:0 20px}
-.cities{position:static;height:64px;border-bottom:1.5px solid #ffffff1f}.cities .belt{animation-duration:110s}.cities span{font-weight:500;color:#eaf8ef}.cities b{font-size:17px;white-space:nowrap}
+.cities{position:static;height:64px;border-bottom:1.5px solid #ffffff1f}.cities .belt{animation-duration:150s}.cities span{font-weight:500;color:#eaf8ef}.cities b{font-size:17px;white-space:nowrap}
 .mid{justify-content:center}
 .menu,.place{padding:clamp(64px,8vw,120px) var(--pad) 0;max-width:1440px;margin:auto}
 .head{margin-bottom:44px}.head p{margin-top:14px;font-size:19px}
