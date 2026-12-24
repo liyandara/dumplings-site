@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dumplings.lk | Dumplings, bowls, coffee and sodas in Negombo</title>
-<meta name="description" content="Dumplings.lk in Negombo, Sri Lanka. Pan fried dumplings, rice and noodle bowls, coffee and house sodas, 7am to 1am.">
-<meta property="og:title" content="Dumplings.lk | Negombo">
+<title>Dumplings.lk | Dumplings, bowls, coffee and sodas in Sri Lanka</title>
+<meta name="description" content="Dumplings.lk, coming soon to the leading cities of Sri Lanka. Pan fried dumplings, rice and noodle bowls, coffee and house sodas, 7am to 1am.">
+<meta property="og:title" content="Dumplings.lk | Sri Lanka">
 <meta property="og:description" content="Pan fried dumplings, rice and noodle bowls, coffee and house sodas.">
 <meta property="og:image" content="https://dumplings.lk/share.jpg">
 <meta property="og:url" content="https://dumplings.lk/">
@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#a5e3bd">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="poppins-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#menu">Skip to the menu</a>
@@ -27,7 +27,7 @@
   <section class="hero">
     <div class="say">
       <h1>Hot dumplings, cold sodas, good coffee.</h1>
-      <p>Pan fried when you order and served with soy sesame sauce. Order delivery on Uber Eats now, and visit our mint green outlet in Negombo soon.</p>
+      <p>Pan fried when you order and served with soy sesame sauce. Order delivery on Uber Eats now, and visit our mint green outlets around Sri Lanka soon.</p>
       <div class="acts"><a class="btn" href="https://www.ubereats.com/lk/store/dumplingslk/TJ5MIi8UVWiJhejtv5FWMg">Order on Uber Eats</a><a class="btn line" href="#menu">See the menu</a></div>
     </div>
     <img src="mixed.webp" width="1088" height="1089" alt="Ten pan fried dumplings in green, white, red and yellow dough with soy sesame sauce" fetchpriority="high">
@@ -74,8 +74,8 @@
     <div class="about">
       <div>
         <h2>Pull up a stool</h2>
-        <p>Coming soon to Negombo. A bright counter, stools by the window and tables outside, ready for coffee at 7am or dumplings at midnight.</p>
-        <dl class="facts"><div><dt>Opening hours</dt><dd>7am to 1am, every day</dd></div><div><dt>Where</dt><dd>Negombo, Sri Lanka</dd></div><div><dt>Delivery</dt><dd>Uber Eats, 11am to 11pm</dd></div><div><dt>Ways to eat</dt><dd>Sit outside or takeaway</dd></div></dl>
+        <p>Coming soon to the leading cities of Sri Lanka. A bright counter, stools by the window and tables outside, for coffee at 7am or dumplings at midnight.</p>
+        <dl class="facts"><div><dt>Opening hours</dt><dd>7am to 1am, every day</dd></div><div><dt>Where</dt><dd>Leading cities of Sri Lanka</dd></div><div><dt>Delivery</dt><dd>Uber Eats, 11am to 11pm</dd></div><div><dt>Ways to eat</dt><dd>Sit outside or takeaway</dd></div></dl>
       </div>
       <img src="interior.webp" width="1312" height="869" loading="lazy" alt="Interior with a mint green tiled counter, bamboo steamers and an espresso machine">
     </div>
@@ -87,10 +87,13 @@
     <div class="acts mid"><a class="btn" href="https://www.ubereats.com/lk/store/dumplingslk/TJ5MIi8UVWiJhejtv5FWMg">Order on Uber Eats</a><a class="btn line" href="https://wa.me/94775432432?text=Hi%20Dumplings.lk%21">Message us on WhatsApp</a></div>
   </section>
 </main>
-<footer><span>Stratagem Food Solutions</span><span>Negombo</span></footer>
+<div class="run cities" role="note" aria-label="Coming soon to Negombo, Colombo, Mount Lavinia, Moratuwa, Kandy, Galle, Unawatuna, Weligama, Mirissa, Matara, Tangalle, Hikkaduwa, Bentota, Beruwala, Ella, Nuwara Eliya, Sigiriya, Dambulla, Anuradhapura, Polonnaruwa, Kurunegala, Wennappuwa, Chilaw, Kalpitiya, Jaffna, Trincomalee, Pasikudah, Batticaloa, Arugam Bay"><div class="belt" aria-hidden="true"></div></div>
+<footer><span>Stratagem Food Solutions</span><span>Coming soon across Sri Lanka</span></footer>
 <script>
 const b=document.querySelector('.belt'),t='<span>Coming soon</span><i></i><span>Dumplings.lk</span><i></i>';
 b.innerHTML='<div>'+t.repeat(12)+'</div><div>'+t.repeat(12)+'</div>';
+const c=document.querySelector('.cities'),n=c.getAttribute('aria-label').replace('Coming soon to ','').split(', ');
+c.firstChild.innerHTML=('<div>'+n.map((x,i)=>(i%5?'':'<b>Coming soon</b><i></i>')+'<span>'+x+'</span><i></i>').join('')+'</div>').repeat(2);
 </script>
 </body>
 </html>
