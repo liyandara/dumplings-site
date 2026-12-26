@@ -59,7 +59,7 @@ dd{margin:0;font-variant-numeric:tabular-nums}
 .last{background:var(--mint);margin-top:clamp(72px,9vw,130px);padding:clamp(64px,8vw,110px) var(--pad);text-align:center}
 .last p{font-size:20px;margin:18px 0 30px}
 footer{background:#fff;display:flex;justify-content:center;padding:13px var(--pad)}
-.logos{display:grid;grid-template-columns:repeat(3,84px);justify-content:center;gap:20px}
+.logos{display:grid;grid-template-columns:repeat(2,84px);justify-content:center;gap:20px}
 .ico{display:grid;place-items:center;height:84px;border-radius:24px;background:var(--bg);transition:transform .15s}.ico svg{width:46px;height:46px;fill:#fff}
 @media(hover:hover){.ico:hover{transform:translateY(-3px)}}
 .ue{--bg:#000}.ue svg{fill:#06c167}.wa{--bg:#25d366}.fb{--bg:#0866ff}.tt{--bg:#000}.li{--bg:#0a66c2}
