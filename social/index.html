@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Dumplings.lk posters</title>
+<style>
+@font-face{font-family:P;src:url(/poppins-Medium.woff2);font-weight:500}
+@font-face{font-family:P;src:url(/poppins-Bold.woff2);font-weight:700}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden}
+body{--u:min(1vw,.75vh);font:500 calc(3.4*var(--u))/1.35 P,sans-serif;color:#17342b;background:#a5e3bd;height:100vh;padding:calc(8*var(--u));display:flex;flex-direction:column}
+body.light{background:#f3fbf6}body.dark{background:#17342b;color:#f3fbf6}
+h1{font-size:calc(12*var(--u));line-height:1.02;letter-spacing:-.045em;font-weight:700;text-wrap:balance}
+h1.long{font-size:calc(9.4*var(--u))}
+p{margin-top:calc(2.4*var(--u));font-size:calc(4.1*var(--u));color:#2d7a5a;text-wrap:balance}
+body.dark p{color:#a5e3bd}
+.pic{flex:1;min-height:0;margin:calc(5*var(--u)) 0;border-radius:calc(4*var(--u));background:center/cover}
+table{width:100%;border-collapse:collapse;margin:calc(4*var(--u)) 0;flex:1}
+td{border-top:1px solid #17342b40;font-size:calc(3.5*var(--u))}body.dark td{border-color:#a5e3bd50}
+td:not(:first-child){text-align:right;font-weight:700;font-variant-numeric:tabular-nums;width:calc(15*var(--u))}
+tr.h td{font-size:calc(2.9*var(--u));font-weight:500;border-top:0}tr.h td:first-child{font-weight:700;font-size:calc(3.9*var(--u))}
+body.big td{font-size:calc(5*var(--u));white-space:nowrap}body.list td{font-size:calc(3.25*var(--u));white-space:nowrap;line-height:1.2}body.list table{margin:calc(3*var(--u)) 0}body.list tr.h td:first-child{font-size:calc(3.9*var(--u))}
+footer{display:flex;justify-content:space-between;align-items:baseline;font-size:calc(3.3*var(--u))}footer b{font-size:calc(5*var(--u));letter-spacing:-.045em}
+</style></head><body><script>
+const T={
+menu:['The menu','LKR, the same as on Uber Eats','',[['Dumplings','5','10','15'],['Kochchi Veggie','','1,900','2,750'],['Chick Magnet, chicken','1,100','2,000','2,900'],['Kochchi Kick Chicken','1,150','2,050','3,050'],['Ginger Ninja Chicken','','2,050','3,050'],['Prawn Star, Prawn Crazy','1,250','2,300','3,350'],['Bowls','','Rice','Noodle'],['Veg Out, veggie','','1,250','1,350'],['Chick Happens, chicken','','1,350','1,450'],['Hot Cluck, spicy chicken','','1,400','1,500'],['Prawn to Be Wild, prawn','','1,500','1,600'],['Drinks','','',''],['Hot coffee','','','750 to 900'],['Iced coffee and Milo','','','950 to 1,250'],['Fruit sodas','','','650']],'light list'],
+t8:['15 to share','One box, one filling, LKR','',[['Kochchi Veggie','2,750'],['Chick Magnet','2,900'],['Kochchi Kick','3,050'],['Ginger Ninja','3,050'],['Prawn Crazy','3,350']],'big'],
+w11:['Lunch starts at 11','Dumplings and bowls until 11pm, every day','spread','','light'],
+w14:['Know your colours','','',[['Green','Veggie'],['White','Chicken'],['Red','Spicy chicken'],['Yellow','Prawn']],'big'],
+w17:['Chick Magnet','5 chicken dumplings, LKR 1,100','chicken','','light'],
+w20:['Veg Out Party','Three veggie rice bowls, one order','',[['One by one','3,750'],['Together, LKR','2,500']],'big dark'],
+h11:['Rice, three dumplings, done','Rice bowls from LKR 1,250','rice','','light'],
+h14:['Passion Pop','Passion fruit, lime, lots of ice. LKR 650','soda','',''],
+h17:['Last order of 2026?','The kitchen cooks until 11pm','mixed','','dark'],
+h20:['One plate, many hands','Mix your boxes. 15 pieces from LKR 2,750','mixed','','light'],
+f11:['No cooking today','Let the new year start slowly','noodle','',''],
+f14:['Cool Story','Iced latte, LKR 950','latte','','light'],
+f17:['Spicy or not?','Vote in the comments','',[['Kochchi Kick','Spicy'],['Chick Magnet','Not spicy']],'big dark'],
+f20:['Two boxes feed four','About seven dumplings each','',[['15 Chick Magnet','2,900'],['15 Kochchi Veggie','2,750'],['Together, LKR','5,650']],'big']
+};
+const k=location.search.slice(1)||'menu',[h,p,i,t,c]=T[k];document.body.className=c;
+const e=(n,x,q)=>{const o=document.createElement(n);if(x)o.textContent=x;if(q)o.className=q;document.body.append(o);return o};
+e('h1',h,h.length>19?'long':'');if(p)e('p',p);if(i)e('div','','pic').style.backgroundImage=`url(/${i}.webp)`;
+if(t){const b=e('table');t.forEach(r=>{const w=b.insertRow();if(k=='menu'&&/ to /.test(r[3])){w.insertCell().textContent=r[0];const d=w.insertCell();d.colSpan=3;d.textContent=r[3];return}if(['Dumplings','Bowls','Drinks'].includes(r[0]))w.className='h';r.forEach(x=>w.insertCell().textContent=x)})}
+const f=e('footer');f.innerHTML='<b>Dumplings.lk</b><span>Negombo, on Uber Eats</span>';
+</script></body></html>
