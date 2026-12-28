@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /partner-proposal.pdf
+Disallow: /munnakkaraya.pdf
 Sitemap: https://dumplings.lk/sitemap.xml
