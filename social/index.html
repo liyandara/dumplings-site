@@ -17,7 +17,7 @@ td{border-top:1px solid #17342b40;font-size:calc(3.5*var(--u))}body.dark td{bord
 td:not(:first-child){text-align:right;font-weight:700;font-variant-numeric:tabular-nums;width:calc(15*var(--u))}
 tr.h td{font-size:calc(2.9*var(--u));font-weight:500;border-top:0}tr.h td:first-child{font-weight:700;font-size:calc(3.9*var(--u))}
 body.big td{font-size:calc(5*var(--u));white-space:nowrap}body.list td{font-size:calc(3.25*var(--u));white-space:nowrap;line-height:1.2}body.list table{margin:calc(3*var(--u)) 0}body.list tr.h td:first-child{font-size:calc(3.9*var(--u))}
-footer{display:flex;justify-content:space-between;align-items:baseline;font-size:calc(3.3*var(--u))}footer b{font-size:calc(5*var(--u));letter-spacing:-.045em}
+footer{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;font-size:calc(3.3*var(--u))}footer b{font-size:calc(5*var(--u));letter-spacing:-.045em}
 @media(min-aspect-ratio:1/1){body{--u:min(.62vw,1.1vh);display:grid;grid-template:auto 1fr auto/1fr 1.05fr;column-gap:calc(8*var(--u));padding:calc(7*var(--u))}h1,p,footer{grid-column:1}h1{align-self:start}.pic,table{grid-column:2;grid-row:1/4;margin:0;height:100%}body.list table{margin:0}body.list td{font-size:calc(3.2*var(--u))}footer{grid-row:3;display:block}footer b{display:block;font-size:calc(6*var(--u))}}
 </style></head><body><script>
 const T={
@@ -73,6 +73,32 @@ d11:['Saturday, no pans','Yours can stay in the cupboard','bowl-rice','','light'
 d14:['Staying in a hotel?','What to write for the rider','',[['Pin','The right hotel'],['Meet','In the lobby'],['Phone','On and close by']],'big'],
 d17:['New here? Start mild','','',[['First','Chick Magnet'],['Then','Ginger Ninja'],['Brave','Kochchi Kick']],'big dark'],
 d20:['Big table, big order','Pick boxes of 15 and share them all','table','','light'],
+g11:['Sunday starts at 11','So does our kitchen','bowl-rice','','light'],
+g14:['Iced or hot?','Same coffee question, every day','',[['Iced','Cool Story'],['Hot','Love You a Latte'],['Neither','Iced Milo']],'big'],
+g17:['Dinner for two','Two boxes, two fillings','',[['Mild','10 Chick Magnet'],['Spicy','10 Kochchi Kick']],'big dark'],
+g20:['Sunday, for eight','Four boxes, 60 dumplings','',[['Mild','15 Chick Magnet'],['Spicy','15 Kochchi Kick'],['Ginger','15 Ginger Ninja'],['No meat','15 Kochchi Veggie']],'big'],
+k14:['Sweet Talk','What is in the glass','',[['Strong','Coffee'],['Sweet','Condensed milk'],['Cold','Ice']],'big'],
+k17:['Too spicy?','What helps, in order','',[['1','Something milky'],['2','A bite of rice'],['Skip','Water']],'big'],
+k20:['The box in the middle','Fifteen Ginger Ninja and no plan','ginger','','dark'],
+l11:['Chick Happens','Our chicken dumpling bowl','bowl-noodle','','light'],
+l14:['Americano','Coffee, water, nothing to hide','',[['Milk','No'],['Foam','No'],['Excuses','No']],'big dark'],
+l17:['Steamed or fried?','What you get','',[['Steamed','Soft all over'],['Pan fried','Crisp base'],['Deep fried','Crisp all over'],['Ours','Pan fried']],'big'],
+l20:['Two fillings, no argument','One box each, meet in the middle','spicy','','light'],
+n11:['Hot Cluck for lunch','Spicy chicken dumplings, in a bowl','',[['On top','3 spicy chicken'],['Below','Rice or noodles'],['Close by','A cold drink']],'big'],
+n14:['Passion fruit or ginger?','Vote with a comment','',[['Passion Pop','Passion fruit'],['Ginger Zinger','Ginger']],'big dark'],
+n17:['Ordering for the office?','Four steps','',[['First','Count people'],['Then','Ask about allergies'],['Then','One filling per box'],['Last','One order']],'big'],
+n20:['Ten people, party food','Three each, with other food around','',[['Box one','15 Chick Magnet'],['Box two','15 Kochchi Veggie']],'big'],
+o11:['Veg Out, stay in','Our veggie dumpling bowl','bowl-rice','',''],
+o14:['Flat white weather','Which is every weather','flat-white','','dark'],
+o17:['Ordering late?','We cook until 11pm','',[['Kitchen','11am to 11pm'],['Better by','10.30pm'],['Every day','Yes']],'big'],
+o20:['Three boxes, one film','Pick the film first. That takes longer','chicken','','dark'],
+q11:['Happy Thai Pongal','To everyone celebrating today','','','light'],
+q14:['Melon Drama','Watermelon, mint, soda, ice','',[['Drama','Some'],['Watermelon','Lots'],['Coffee','None']],'big'],
+q17:['One filling per box','How to get a mix','',[['Want two?','Two boxes'],['Want three?','Three boxes'],['Want one?','Easy']],'big dark'],
+q20:['Friday, all veggie','Two boxes of Kochchi Veggie','veggie','','light'],
+r11:['Beach, then noodles','In that order','bowl-noodle','','light'],
+r14:['Iced Milo, no homework','School’s Out, every day','',[['Coffee','None'],['Milo','Yes'],['Homework','Done, right?']],'big'],
+r20:['Prawn Crazy, 15 pieces','Prawn dumplings to share, or not','',[['Filling','Prawn'],['Cooked','Pan fried'],['Dip','Soy sesame'],['Share','Up to you']],'big dark'],
 f11:['No cooking today','Let the new year start slowly','bowl-noodle','',''],
 f14:['Cool Story','Our iced latte','latte','','light'],
 f17:['Spicy or not?','Vote in the comments','',[['Kochchi Kick','Spicy'],['Chick Magnet','Not spicy']],'big dark'],
