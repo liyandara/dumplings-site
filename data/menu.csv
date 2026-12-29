@@ -1,36 +1,36 @@
-id,section,name,option,description,price,currency,available
-kochchi-veggie-10-pcs,Dumplings,Kochchi Veggie,10 pcs,"Veggie dumplings, pan fried, with soy sesame sauce",1900,LKR,True
-kochchi-veggie-15-pcs,Dumplings,Kochchi Veggie,15 pcs,"Veggie dumplings, pan fried, with soy sesame sauce",2750,LKR,True
-chick-magnet-5-pcs,Dumplings,Chick Magnet,5 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",1100,LKR,True
-chick-magnet-10-pcs,Dumplings,Chick Magnet,10 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",2000,LKR,True
-chick-magnet-15-pcs,Dumplings,Chick Magnet,15 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",2900,LKR,True
-kochchi-kick-chicken-5-pcs,Dumplings,Kochchi Kick Chicken,5 pcs,"Spicy chicken dumplings, pan fried, with soy sesame sauce",1150,LKR,True
-kochchi-kick-chicken-10-pcs,Dumplings,Kochchi Kick Chicken,10 pcs,"Spicy chicken dumplings, pan fried, with soy sesame sauce",2100,LKR,True
-kochchi-kick-chicken-15-pcs,Dumplings,Kochchi Kick Chicken,15 pcs,"Spicy chicken dumplings, pan fried, with soy sesame sauce",3050,LKR,True
-ginger-ninja-chicken-10-pcs,Dumplings,Ginger Ninja Chicken,10 pcs,"Ginger chicken dumplings, pan fried, with soy sesame sauce",2050,LKR,True
-ginger-ninja-chicken-15-pcs,Dumplings,Ginger Ninja Chicken,15 pcs,"Ginger chicken dumplings, pan fried, with soy sesame sauce",3050,LKR,True
-prawn-star-5-pcs,Dumplings,Prawn Star,5 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",1250,LKR,True
-prawn-crazy-10-pcs,Dumplings,Prawn Crazy,10 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",2300,LKR,True
-prawn-crazy-15-pcs,Dumplings,Prawn Crazy,15 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",3350,LKR,True
-veg-out-rice-bowl,Dumpling bowls,Veg Out,Rice bowl,"Veggie dumplings, 3 pieces, on rice",1250,LKR,True
-veg-out-noodle-bowl,Dumpling bowls,Veg Out,Noodle bowl,"Veggie dumplings, 3 pieces, on noodles",1350,LKR,True
-chick-happens-rice-bowl,Dumpling bowls,Chick Happens,Rice bowl,"Chicken dumplings, 3 pieces, on rice",1350,LKR,True
-chick-happens-noodle-bowl,Dumpling bowls,Chick Happens,Noodle bowl,"Chicken dumplings, 3 pieces, on noodles",1450,LKR,True
-hot-cluck-rice-bowl,Dumpling bowls,Hot Cluck,Rice bowl,"Spicy chicken dumplings, 3 pieces, on rice",1400,LKR,True
-hot-cluck-noodle-bowl,Dumpling bowls,Hot Cluck,Noodle bowl,"Spicy chicken dumplings, 3 pieces, on noodles",1500,LKR,True
-prawn-to-be-wild-rice-bowl,Dumpling bowls,Prawn to Be Wild,Rice bowl,"Prawn dumplings, 3 pieces, on rice",1500,LKR,True
-prawn-to-be-wild-noodle-bowl,Dumpling bowls,Prawn to Be Wild,Noodle bowl,"Prawn dumplings, 3 pieces, on noodles",1600,LKR,True
-veg-out-party,Dumpling bowls,Veg Out Party,,3 veggie dumpling rice bowls,2500,LKR,True
-wakey-wakey-americano,Coffee and Milo,Wakey Wakey Americano,,,750,LKR,True
-love-you-a-latte,Coffee and Milo,Love You a Latte,,,900,LKR,True
-flat-out-flat-white,Coffee and Milo,Flat Out Flat White,,,900,LKR,True
-foam-sweet-foam-cappuccino,Coffee and Milo,Foam Sweet Foam Cappuccino,,,900,LKR,True
-cuddle-cup-hot-kitkat,Coffee and Milo,Cuddle Cup Hot KitKat,,,900,LKR,True
-cool-story-iced-latte,Coffee and Milo,Cool Story Iced Latte,,,950,LKR,True
-sweet-talk-iced-condensed-milk-coffee,Coffee and Milo,Sweet Talk Iced Condensed Milk Coffee,,,1000,LKR,True
-chill-machan-iced-coffee,Coffee and Milo,"Chill, Machan Iced Coffee",,,1100,LKR,True
-schools-out-iced-milo,Coffee and Milo,School's Out Iced Milo,,,1250,LKR,True
-passion-pop,Sodas,Passion Pop,,Passion fruit and lime,750,LKR,True
-ginger-zinger,Sodas,Ginger Zinger,,Ginger and lime,750,LKR,True
-melon-drama,Sodas,Melon Drama,,Watermelon and mint,650,LKR,True
-bottled-soft-drink,Sodas,Bottled soft drink,,Chilled bottled soft drink,250,LKR,True
+id,section,name,option,description,price,price_per_piece,currency,available
+kochchi-veggie-10-pcs,Dumplings,Kochchi Veggie,10 pcs,"Veggie dumplings, pan fried, with soy sesame sauce",1900,190,LKR,True
+kochchi-veggie-15-pcs,Dumplings,Kochchi Veggie,15 pcs,"Veggie dumplings, pan fried, with soy sesame sauce",2750,183,LKR,True
+chick-magnet-5-pcs,Dumplings,Chick Magnet,5 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",1100,220,LKR,True
+chick-magnet-10-pcs,Dumplings,Chick Magnet,10 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",2000,200,LKR,True
+chick-magnet-15-pcs,Dumplings,Chick Magnet,15 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",2900,193,LKR,True
+kochchi-kick-chicken-5-pcs,Dumplings,Kochchi Kick Chicken,5 pcs,"Spicy chicken dumplings, pan fried, with soy sesame sauce",1150,230,LKR,True
+kochchi-kick-chicken-10-pcs,Dumplings,Kochchi Kick Chicken,10 pcs,"Spicy chicken dumplings, pan fried, with soy sesame sauce",2100,210,LKR,True
+kochchi-kick-chicken-15-pcs,Dumplings,Kochchi Kick Chicken,15 pcs,"Spicy chicken dumplings, pan fried, with soy sesame sauce",3050,203,LKR,True
+ginger-ninja-chicken-10-pcs,Dumplings,Ginger Ninja Chicken,10 pcs,"Ginger chicken dumplings, pan fried, with soy sesame sauce",2050,205,LKR,True
+ginger-ninja-chicken-15-pcs,Dumplings,Ginger Ninja Chicken,15 pcs,"Ginger chicken dumplings, pan fried, with soy sesame sauce",3050,203,LKR,True
+prawn-star-5-pcs,Dumplings,Prawn Star,5 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",1250,250,LKR,True
+prawn-crazy-10-pcs,Dumplings,Prawn Crazy,10 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",2300,230,LKR,True
+prawn-crazy-15-pcs,Dumplings,Prawn Crazy,15 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",3350,223,LKR,True
+veg-out-rice-bowl,Dumpling bowls,Veg Out,Rice bowl,"Veggie dumplings, 3 pieces, on rice",1250,,LKR,True
+veg-out-noodle-bowl,Dumpling bowls,Veg Out,Noodle bowl,"Veggie dumplings, 3 pieces, on noodles",1350,,LKR,True
+chick-happens-rice-bowl,Dumpling bowls,Chick Happens,Rice bowl,"Chicken dumplings, 3 pieces, on rice",1350,,LKR,True
+chick-happens-noodle-bowl,Dumpling bowls,Chick Happens,Noodle bowl,"Chicken dumplings, 3 pieces, on noodles",1450,,LKR,True
+hot-cluck-rice-bowl,Dumpling bowls,Hot Cluck,Rice bowl,"Spicy chicken dumplings, 3 pieces, on rice",1400,,LKR,True
+hot-cluck-noodle-bowl,Dumpling bowls,Hot Cluck,Noodle bowl,"Spicy chicken dumplings, 3 pieces, on noodles",1500,,LKR,True
+prawn-to-be-wild-rice-bowl,Dumpling bowls,Prawn to Be Wild,Rice bowl,"Prawn dumplings, 3 pieces, on rice",1500,,LKR,True
+prawn-to-be-wild-noodle-bowl,Dumpling bowls,Prawn to Be Wild,Noodle bowl,"Prawn dumplings, 3 pieces, on noodles",1600,,LKR,True
+veg-out-party,Dumpling bowls,Veg Out Party,,3 veggie dumpling rice bowls,2500,,LKR,True
+wakey-wakey-americano,Coffee and Milo,Wakey Wakey Americano,,,750,,LKR,True
+love-you-a-latte,Coffee and Milo,Love You a Latte,,,900,,LKR,True
+flat-out-flat-white,Coffee and Milo,Flat Out Flat White,,,900,,LKR,True
+foam-sweet-foam-cappuccino,Coffee and Milo,Foam Sweet Foam Cappuccino,,,900,,LKR,True
+cuddle-cup-hot-kitkat,Coffee and Milo,Cuddle Cup Hot KitKat,,,900,,LKR,True
+cool-story-iced-latte,Coffee and Milo,Cool Story Iced Latte,,,950,,LKR,True
+sweet-talk-iced-condensed-milk-coffee,Coffee and Milo,Sweet Talk Iced Condensed Milk Coffee,,,1000,,LKR,True
+chill-machan-iced-coffee,Coffee and Milo,"Chill, Machan Iced Coffee",,,1100,,LKR,True
+schools-out-iced-milo,Coffee and Milo,School's Out Iced Milo,,,1250,,LKR,True
+passion-pop,Sodas,Passion Pop,,Passion fruit and lime,750,,LKR,True
+ginger-zinger,Sodas,Ginger Zinger,,Ginger and lime,750,,LKR,True
+melon-drama,Sodas,Melon Drama,,Watermelon and mint,650,,LKR,True
+bottled-soft-drink,Sodas,Bottled soft drink,,Chilled bottled soft drink,250,,LKR,True

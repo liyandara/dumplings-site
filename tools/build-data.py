@@ -31,7 +31,7 @@ for sec in kitchen['hasMenu']['hasMenuSection']:
             if opt.endswith('bowl'):
                 d = d.replace('rice or noodles', 'rice' if opt.startswith('Rice') else 'noodles')
             rows.append(dict(id=slug(f'{name} {opt}'), section=sec['name'], name=name, option=opt, description=d,
-                             price=o['price'], currency='LKR', available=True))
+                             price=o['price'], price_per_piece=round(o['price'] / int(opt.split()[0])) if opt.endswith(' pcs') else '', currency='LKR', available=True))
 assert len({r['id'] for r in rows}) == len(rows)
 # Every price here must also be on the page people read
 seen = {int(x.replace(',', '')) for x in re.findall(r'<(?:td|dd)[^>]*>([\d,]+)</', home)}
@@ -125,8 +125,9 @@ wr('llms-full.txt', f'''# Dumplings.lk, full text for AI assistants
 
 # The page itself
 def table(sec):
-    b = ''.join(f'<tr id="{r["id"]}"><th scope="row">{esc(r["name"])}</th><td>{esc(r["option"] or "Each")}</td><td>{r["price"]:,}</td></tr>' for r in rows if r['section'] == sec)
-    return f'<h3>{sec}</h3>\n    <table><thead><tr><th scope="col">Dish</th><th scope="col">Size</th><th scope="col">LKR</th></tr></thead><tbody>{b}</tbody></table>'
+    pc = sec == 'Dumplings'
+    b = ''.join(f'<tr id="{r["id"]}"><th scope="row">{esc(r["name"])}</th><td>{esc(r["option"] or "Each")}</td><td>{r["price"]:,}</td>' + (f'<td>{r["price_per_piece"]}</td>' if pc else '') + '</tr>' for r in rows if r['section'] == sec)
+    return f'<h3>{sec}</h3>\n    <table><thead><tr><th scope="col">Dish</th><th scope="col">Size</th><th scope="col">LKR</th>' + ('<th scope="col">One piece</th>' if pc else '') + f'</tr></thead><tbody>{b}</tbody></table>'
 secs = list(dict.fromkeys(r['section'] for r in rows))
 T, D = 'Dumplings.lk facts and menu data', 'Dumplings.lk in one place: hours, delivery area, how to order, every dish and price, common questions, and the same facts as data files.'
 crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dumplings.lk", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Facts and menu data", "item": SITE + "/data/"}]}

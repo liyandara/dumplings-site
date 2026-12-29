@@ -106,7 +106,7 @@ We cook from 11am to 11pm, every day. Uber Eats decides which addresses a rider 
 
 Staying in a hotel? Put the hotel name and your room number in the delivery note, and tell the front desk that food is coming. More on ordering to a hotel.
 
-### What will I pay?
+### What do dumplings cost?
 - 5 dumplings: from LKR 1,100
 - 10 dumplings: LKR 1,900 to 2,300
 - 15 dumplings: LKR 2,750 to 3,350
@@ -114,6 +114,19 @@ Staying in a hotel? Put the hotel name and your room number in the delivery note
 - Noodle bowls: LKR 1,350 to 1,600
 
 You pay the price of your food on Uber Eats, which can differ from this list, plus the delivery and service fees Uber sets. The app shows the full total before you place the order. Ordering for two or more? Put it all in one order, and you pay for delivery once.
+
+### The price of one dumpling
+
+One dumpling works out at LKR 183 to 250. The bigger the box, the less each one costs.
+
+Filling | Box of 5 | Box of 10 | Box of 15
+Kochchi Veggie | - | 190 | 183
+Chick Magnet, chicken | 220 | 200 | 193
+Kochchi Kick, spicy chicken | 230 | 210 | 203
+Ginger Ninja, ginger chicken | - | 205 | 203
+Prawn Star, Prawn Crazy | 250 | 230 | 223
+
+These are our menu prices in LKR divided by the number of dumplings, to the nearest rupee. We sell them by the box, not one by one, and Uber Eats prices can differ.
 
 ### How to keep them crisp
 
@@ -220,6 +233,18 @@ Four people, lighter dinner | 30 pcs: 15 each of two fillings | 5,650
 Four people, full dinner | 40 pcs: 15 each of two fillings, 10 of a third | 7,850
 
 Prices are in LKR. The 30 pieces are 15 chicken and 15 veggie. The 40 pieces are 15 chicken, 15 spicy chicken and 10 veggie. More ideas are on our dinner for four page.
+
+### Dinner for one
+
+A bowl and a drink, or a box of 10, is dinner for one. No plate, no pan, no sharing.
+
+You want | Order | Total
+Hungry | 10 Chick Magnet | 2,000
+Warm rice | Chick Happens rice bowl and a Passion Pop | 2,100
+No meat | Veg Out noodle bowl and a Ginger Zinger | 2,100
+Light | 5 Chick Magnet and a bottled soft drink | 1,350
+
+Totals are in LKR from our menu, before Uber's fees. Ordered 10 and stopped at six? See how to keep and reheat the rest.
 
 ### When a bowl is the better order
 
