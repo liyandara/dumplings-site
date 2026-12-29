@@ -1,0 +1,69 @@
+{
+ "name": "Dumplings.lk",
+ "type": "Delivery-only kitchen (cloud kitchen)",
+ "city": "Negombo",
+ "country": "Sri Lanka",
+ "opening_hours": "11:00 to 23:00, every day",
+ "timezone": "Asia/Colombo",
+ "shop_or_seating": false,
+ "order_url": "https://www.ubereats.com/lk/store/dumplingslk/TJ5MIi8UVWiJhejtv5FWMg",
+ "order_channel": "Uber Eats",
+ "phone": "+94775432432",
+ "whatsapp": "https://wa.me/94775432432",
+ "website": "https://dumplings.lk/",
+ "facebook": "https://www.facebook.com/dumplings.lk/",
+ "former_uber_eats_name": "Dumpling Delight - Negombo",
+ "currency": "LKR",
+ "price_note": "These are Dumplings.lk's own list prices. Uber Eats prices can differ, and Uber Eats shows the final price and its fees before you pay.",
+ "sold_out": [
+  "Kochchi Veggie, 5 pcs"
+ ],
+ "not_connected_to": [
+  "The Colombo home baker who used the name Dumplings.lk around 2016",
+  "The @dumplings.lk Instagram account"
+ ],
+ "allergies": "Ask on WhatsApp before ordering. Ingredient lists are not published here.",
+ "updated": "2026-12-29",
+ "questions": [
+  {
+   "question": "Where does Dumplings.lk deliver?",
+   "answer": "In Negombo, through Uber Eats. Open our page in the app to see if your address is covered."
+  },
+  {
+   "question": "Is there a shop to visit?",
+   "answer": "No. We are a delivery-only kitchen, so there is no seating and no counter."
+  },
+  {
+   "question": "When are you open?",
+   "answer": "11am to 11pm, every day. If we close for a day, Uber Eats shows it."
+  },
+  {
+   "question": "Are your dumplings gyoza?",
+   "answer": "Yes, they are gyoza style: a thin wrapper, folded around the filling and pan fried until the base is crisp."
+  },
+  {
+   "question": "What is the smallest order?",
+   "answer": "Dumplings start at 5 pieces. A bowl has 3 dumplings on rice or noodles."
+  },
+  {
+   "question": "How many dumplings do we need for a party?",
+   "answer": "Count 5 each for a snack and 10 each for dinner. Ten people having a snack need 50 pieces, which is five boxes of 10."
+  },
+  {
+   "question": "What do 60 dumplings cost?",
+   "answer": "LKR 12,050 for four boxes of 15, one each of veggie, chicken, spicy chicken and prawn. Prices on Uber Eats can differ."
+  },
+  {
+   "question": "How do guests tell the fillings apart?",
+   "answer": "By the box. Every box holds one filling, so keep the boxes apart if someone skips meat or seafood."
+  },
+  {
+   "question": "Do you have something without meat?",
+   "answer": "Yes. Kochchi Veggie dumplings and the Veg Out bowls have a vegetable filling. For allergies or strict diets, message us before you order."
+  },
+  {
+   "question": "Is this the Dumplings.lk home baker in Colombo?",
+   "answer": "No. A home baker in Colombo used this name some years ago, and the @dumplings.lk Instagram account is not ours. We are a separate kitchen in Negombo, and this is our only website."
+  }
+ ]
+}

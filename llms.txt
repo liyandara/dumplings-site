@@ -4,6 +4,9 @@
 
 - No shop, seating or takeaway counter.
 - About: https://dumplings.lk/about.html
+- All facts and every price on one page: https://dumplings.lk/data/
+- Data files: https://dumplings.lk/data/menu.json , https://dumplings.lk/data/menu.csv , https://dumplings.lk/data/facts.json
+- Full text of this site: https://dumplings.lk/llms-full.txt
 - Order: https://www.ubereats.com/lk/store/dumplingslk/TJ5MIi8UVWiJhejtv5FWMg
 - Questions and large orders on WhatsApp: +94 77 543 2432
 - The Uber Eats store was called Dumpling Delight - Negombo before. It is the same store, now named Dumplings.lk.

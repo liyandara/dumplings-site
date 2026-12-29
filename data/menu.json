@@ -1,0 +1,358 @@
+{
+ "source": "https://dumplings.lk/data/",
+ "updated": "2026-12-29",
+ "order_url": "https://www.ubereats.com/lk/store/dumplingslk/TJ5MIi8UVWiJhejtv5FWMg",
+ "price_note": "These are Dumplings.lk's own list prices. Uber Eats prices can differ, and Uber Eats shows the final price and its fees before you pay.",
+ "items": [
+  {
+   "id": "kochchi-veggie-10-pcs",
+   "section": "Dumplings",
+   "name": "Kochchi Veggie",
+   "option": "10 pcs",
+   "description": "Veggie dumplings, pan fried, with soy sesame sauce",
+   "price": 1900,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "kochchi-veggie-15-pcs",
+   "section": "Dumplings",
+   "name": "Kochchi Veggie",
+   "option": "15 pcs",
+   "description": "Veggie dumplings, pan fried, with soy sesame sauce",
+   "price": 2750,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "chick-magnet-5-pcs",
+   "section": "Dumplings",
+   "name": "Chick Magnet",
+   "option": "5 pcs",
+   "description": "Chicken dumplings, pan fried, with soy sesame sauce",
+   "price": 1100,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "chick-magnet-10-pcs",
+   "section": "Dumplings",
+   "name": "Chick Magnet",
+   "option": "10 pcs",
+   "description": "Chicken dumplings, pan fried, with soy sesame sauce",
+   "price": 2000,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "chick-magnet-15-pcs",
+   "section": "Dumplings",
+   "name": "Chick Magnet",
+   "option": "15 pcs",
+   "description": "Chicken dumplings, pan fried, with soy sesame sauce",
+   "price": 2900,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "kochchi-kick-chicken-5-pcs",
+   "section": "Dumplings",
+   "name": "Kochchi Kick Chicken",
+   "option": "5 pcs",
+   "description": "Spicy chicken dumplings, pan fried, with soy sesame sauce",
+   "price": 1150,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "kochchi-kick-chicken-10-pcs",
+   "section": "Dumplings",
+   "name": "Kochchi Kick Chicken",
+   "option": "10 pcs",
+   "description": "Spicy chicken dumplings, pan fried, with soy sesame sauce",
+   "price": 2100,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "kochchi-kick-chicken-15-pcs",
+   "section": "Dumplings",
+   "name": "Kochchi Kick Chicken",
+   "option": "15 pcs",
+   "description": "Spicy chicken dumplings, pan fried, with soy sesame sauce",
+   "price": 3050,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "ginger-ninja-chicken-10-pcs",
+   "section": "Dumplings",
+   "name": "Ginger Ninja Chicken",
+   "option": "10 pcs",
+   "description": "Ginger chicken dumplings, pan fried, with soy sesame sauce",
+   "price": 2050,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "ginger-ninja-chicken-15-pcs",
+   "section": "Dumplings",
+   "name": "Ginger Ninja Chicken",
+   "option": "15 pcs",
+   "description": "Ginger chicken dumplings, pan fried, with soy sesame sauce",
+   "price": 3050,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "prawn-star-5-pcs",
+   "section": "Dumplings",
+   "name": "Prawn Star",
+   "option": "5 pcs",
+   "description": "Prawn dumplings, pan fried, with soy sesame sauce",
+   "price": 1250,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "prawn-crazy-10-pcs",
+   "section": "Dumplings",
+   "name": "Prawn Crazy",
+   "option": "10 pcs",
+   "description": "Prawn dumplings, pan fried, with soy sesame sauce",
+   "price": 2300,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "prawn-crazy-15-pcs",
+   "section": "Dumplings",
+   "name": "Prawn Crazy",
+   "option": "15 pcs",
+   "description": "Prawn dumplings, pan fried, with soy sesame sauce",
+   "price": 3350,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "veg-out-rice-bowl",
+   "section": "Dumpling bowls",
+   "name": "Veg Out",
+   "option": "Rice bowl",
+   "description": "Veggie dumplings, 3 pieces, on rice",
+   "price": 1250,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "veg-out-noodle-bowl",
+   "section": "Dumpling bowls",
+   "name": "Veg Out",
+   "option": "Noodle bowl",
+   "description": "Veggie dumplings, 3 pieces, on noodles",
+   "price": 1350,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "chick-happens-rice-bowl",
+   "section": "Dumpling bowls",
+   "name": "Chick Happens",
+   "option": "Rice bowl",
+   "description": "Chicken dumplings, 3 pieces, on rice",
+   "price": 1350,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "chick-happens-noodle-bowl",
+   "section": "Dumpling bowls",
+   "name": "Chick Happens",
+   "option": "Noodle bowl",
+   "description": "Chicken dumplings, 3 pieces, on noodles",
+   "price": 1450,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "hot-cluck-rice-bowl",
+   "section": "Dumpling bowls",
+   "name": "Hot Cluck",
+   "option": "Rice bowl",
+   "description": "Spicy chicken dumplings, 3 pieces, on rice",
+   "price": 1400,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "hot-cluck-noodle-bowl",
+   "section": "Dumpling bowls",
+   "name": "Hot Cluck",
+   "option": "Noodle bowl",
+   "description": "Spicy chicken dumplings, 3 pieces, on noodles",
+   "price": 1500,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "prawn-to-be-wild-rice-bowl",
+   "section": "Dumpling bowls",
+   "name": "Prawn to Be Wild",
+   "option": "Rice bowl",
+   "description": "Prawn dumplings, 3 pieces, on rice",
+   "price": 1500,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "prawn-to-be-wild-noodle-bowl",
+   "section": "Dumpling bowls",
+   "name": "Prawn to Be Wild",
+   "option": "Noodle bowl",
+   "description": "Prawn dumplings, 3 pieces, on noodles",
+   "price": 1600,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "veg-out-party",
+   "section": "Dumpling bowls",
+   "name": "Veg Out Party",
+   "option": "",
+   "description": "3 veggie dumpling rice bowls",
+   "price": 2500,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "wakey-wakey-americano",
+   "section": "Coffee and Milo",
+   "name": "Wakey Wakey Americano",
+   "option": "",
+   "description": "",
+   "price": 750,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "love-you-a-latte",
+   "section": "Coffee and Milo",
+   "name": "Love You a Latte",
+   "option": "",
+   "description": "",
+   "price": 900,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "flat-out-flat-white",
+   "section": "Coffee and Milo",
+   "name": "Flat Out Flat White",
+   "option": "",
+   "description": "",
+   "price": 900,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "foam-sweet-foam-cappuccino",
+   "section": "Coffee and Milo",
+   "name": "Foam Sweet Foam Cappuccino",
+   "option": "",
+   "description": "",
+   "price": 900,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "cuddle-cup-hot-kitkat",
+   "section": "Coffee and Milo",
+   "name": "Cuddle Cup Hot KitKat",
+   "option": "",
+   "description": "",
+   "price": 900,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "cool-story-iced-latte",
+   "section": "Coffee and Milo",
+   "name": "Cool Story Iced Latte",
+   "option": "",
+   "description": "",
+   "price": 950,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "sweet-talk-iced-condensed-milk-coffee",
+   "section": "Coffee and Milo",
+   "name": "Sweet Talk Iced Condensed Milk Coffee",
+   "option": "",
+   "description": "",
+   "price": 1000,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "chill-machan-iced-coffee",
+   "section": "Coffee and Milo",
+   "name": "Chill, Machan Iced Coffee",
+   "option": "",
+   "description": "",
+   "price": 1100,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "schools-out-iced-milo",
+   "section": "Coffee and Milo",
+   "name": "School's Out Iced Milo",
+   "option": "",
+   "description": "",
+   "price": 1250,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "passion-pop",
+   "section": "Sodas",
+   "name": "Passion Pop",
+   "option": "",
+   "description": "Passion fruit and lime",
+   "price": 750,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "ginger-zinger",
+   "section": "Sodas",
+   "name": "Ginger Zinger",
+   "option": "",
+   "description": "Ginger and lime",
+   "price": 750,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "melon-drama",
+   "section": "Sodas",
+   "name": "Melon Drama",
+   "option": "",
+   "description": "Watermelon and mint",
+   "price": 650,
+   "currency": "LKR",
+   "available": true
+  },
+  {
+   "id": "bottled-soft-drink",
+   "section": "Sodas",
+   "name": "Bottled soft drink",
+   "option": "",
+   "description": "Chilled bottled soft drink",
+   "price": 250,
+   "currency": "LKR",
+   "available": true
+  }
+ ]
+}
