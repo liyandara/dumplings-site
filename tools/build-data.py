@@ -187,6 +187,7 @@ wr('data/index.html', f'''<!DOCTYPE html>
     <ul><li><a href="/about.html">About Dumplings.lk</a></li>{''.join(f'<li><a href="/{p}">{n}</a></li>' for n, p in arts)}</ul>
   </article>
 </main>
+<footer style="margin-top:72px"><a href="https://www.stratagem.lk/"><img src="/stratagem-dumplings-lk.svg" width="330" height="28" alt="STRATAGEM Dumplings.lk" loading="lazy"></a></footer>
 </body>
 </html>
 ''')
