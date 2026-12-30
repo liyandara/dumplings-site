@@ -15,27 +15,27 @@
 
 ## Menu, prices in LKR
 
-- Naughty Veggie, 6 pcs: LKR 1,850. Veggie dumplings with chilli, pan fried, with soy sesame sauce
-- Naughty Veggie, 10 pcs: LKR 3,250. Veggie dumplings with chilli, pan fried, with soy sesame sauce
-- Naughty Veggie, 12 pcs: LKR 3,550. Veggie dumplings with chilli, pan fried, with soy sesame sauce
-- Chick Magnet, 6 pcs: LKR 1,950. Chicken dumplings, pan fried, with soy sesame sauce
-- Chick Magnet, 10 pcs: LKR 3,450. Chicken dumplings, pan fried, with soy sesame sauce
-- Chick Magnet, 12 pcs: LKR 3,750. Chicken dumplings, pan fried, with soy sesame sauce
-- Hot Chicks, 6 pcs: LKR 2,050. Spicy ginger chicken dumplings, pan fried, with soy sesame sauce
-- Hot Chicks, 10 pcs: LKR 3,650. Spicy ginger chicken dumplings, pan fried, with soy sesame sauce
-- Hot Chicks, 12 pcs: LKR 3,950. Spicy ginger chicken dumplings, pan fried, with soy sesame sauce
-- Prawn Star, 6 pcs: LKR 2,150. Prawn dumplings, pan fried, with soy sesame sauce
-- Prawn Star, 10 pcs: LKR 3,850. Prawn dumplings, pan fried, with soy sesame sauce
-- Prawn Star, 12 pcs: LKR 4,150. Prawn dumplings, pan fried, with soy sesame sauce
-- Veg Out, Rice bowl: LKR 1,250. Veggie dumplings, 3 pieces, on rice
-- Veg Out, Noodle bowl: LKR 1,350. Veggie dumplings, 3 pieces, on noodles
-- Chick Happens, Rice bowl: LKR 1,350. Chicken dumplings, 3 pieces, on rice
-- Chick Happens, Noodle bowl: LKR 1,450. Chicken dumplings, 3 pieces, on noodles
-- Hot Cluck, Rice bowl: LKR 1,400. Spicy chicken dumplings, 3 pieces, on rice
-- Hot Cluck, Noodle bowl: LKR 1,500. Spicy chicken dumplings, 3 pieces, on noodles
-- Prawn to Be Wild, Rice bowl: LKR 1,500. Prawn dumplings, 3 pieces, on rice
-- Prawn to Be Wild, Noodle bowl: LKR 1,600. Prawn dumplings, 3 pieces, on noodles
-- Veg Out Party: LKR 2,500. 3 veggie dumpling rice bowls
+- Naughty Veggie, 6 pcs: LKR 1,850. Veggie gyoza with chilli, pan fried, with soy sesame sauce
+- Naughty Veggie, 10 pcs: LKR 3,250. Veggie gyoza with chilli, pan fried, with soy sesame sauce
+- Naughty Veggie, 12 pcs: LKR 3,550. Veggie gyoza with chilli, pan fried, with soy sesame sauce
+- Chick Magnet, 6 pcs: LKR 1,950. Chicken gyoza, pan fried, with soy sesame sauce
+- Chick Magnet, 10 pcs: LKR 3,450. Chicken gyoza, pan fried, with soy sesame sauce
+- Chick Magnet, 12 pcs: LKR 3,750. Chicken gyoza, pan fried, with soy sesame sauce
+- Hot Chicks, 6 pcs: LKR 2,050. Spicy ginger chicken gyoza, pan fried, with soy sesame sauce
+- Hot Chicks, 10 pcs: LKR 3,650. Spicy ginger chicken gyoza, pan fried, with soy sesame sauce
+- Hot Chicks, 12 pcs: LKR 3,950. Spicy ginger chicken gyoza, pan fried, with soy sesame sauce
+- Prawn Star, 6 pcs: LKR 2,150. Prawn gyoza, pan fried, with soy sesame sauce
+- Prawn Star, 10 pcs: LKR 3,850. Prawn gyoza, pan fried, with soy sesame sauce
+- Prawn Star, 12 pcs: LKR 4,150. Prawn gyoza, pan fried, with soy sesame sauce
+- Veg Out, Rice bowl: LKR 1,250. Veggie gyoza, 3 pieces, on rice
+- Veg Out, Noodle bowl: LKR 1,350. Veggie gyoza, 3 pieces, on noodles
+- Chick Happens, Rice bowl: LKR 1,350. Chicken gyoza, 3 pieces, on rice
+- Chick Happens, Noodle bowl: LKR 1,450. Chicken gyoza, 3 pieces, on noodles
+- Hot Cluck, Rice bowl: LKR 1,400. Spicy chicken gyoza, 3 pieces, on rice
+- Hot Cluck, Noodle bowl: LKR 1,500. Spicy chicken gyoza, 3 pieces, on noodles
+- Prawn to Be Wild, Rice bowl: LKR 1,500. Prawn gyoza, 3 pieces, on rice
+- Prawn to Be Wild, Noodle bowl: LKR 1,600. Prawn gyoza, 3 pieces, on noodles
+- Veg Out Party: LKR 2,500. 3 veggie gyoza rice bowls
 - Wakey Wakey Americano: LKR 750
 - Love You a Latte: LKR 900
 - Flat Out Flat White: LKR 900
@@ -70,7 +70,7 @@ Yes, they are gyoza style: a thin wrapper, folded around the filling and pan fri
 
 ### What is the smallest order?
 
-Gyoza start at 6 pieces. A bowl has 3 gyoza on rice or noodles.
+Dumplings start at 6 pieces. A bowl has 3 dumplings on rice or noodles.
 
 ### How many dumplings do we need for a party?
 
@@ -86,7 +86,7 @@ By the box. Every box holds one filling, so keep the boxes apart if someone skip
 
 ### Do you have something without meat?
 
-Yes. Naughty Veggie gyoza and the Veg Out bowls have a vegetable filling. For allergies or strict diets, message us before you order.
+Yes. Naughty Veggie dumplings and the Veg Out bowls have a vegetable filling. For allergies or strict diets, message us before you order.
 
 ### Is this the Dumplings.lk home baker in Colombo?
 

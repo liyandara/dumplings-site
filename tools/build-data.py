@@ -54,7 +54,7 @@ with open('data/menu.csv', 'w', newline='', encoding='utf8') as f:
 PIC = {'Naughty Veggie': 'veggie', 'Chick Magnet': 'chicken', 'Hot Chicks': 'spicy',
        'Rice bowl': 'bowl-rice', 'Noodle bowl': 'bowl-noodle', 'Cool Story Iced Latte': 'latte', 'Flat Out Flat White': 'flat-white', 'Passion Pop': 'soda'}
 F = 'Food, Beverages & Tobacco > '
-CAT = {'Dumplings': F + 'Food Items > Prepared Foods', 'Dumpling bowls': F + 'Food Items > Prepared Foods',
+CAT = {'Gyoza': F + 'Food Items > Prepared Foods', 'Gyoza bowls': F + 'Food Items > Prepared Foods',
        'Coffee and Milo': F + 'Beverages > Coffee', 'Sodas': F + 'Beverages > Soda'}
 DRINK = {'Cool Story Iced Latte': 'Iced latte in a tall glass', 'Flat Out Flat White': 'Hot flat white coffee', 'Passion Pop': 'Passion fruit and lime soda with ice'}
 for p in set(PIC.values()):
@@ -66,7 +66,7 @@ for r in rows:
     if not p: continue
     desc = DRINK.get(r['name']) or r['description']
     size = f", {r['option']}" if r['option'] else ''
-    cat.append(dict(id=r['id'], title=r['name'] + size, description=f"{desc}{size if r['section'] == 'Dumplings' else ''}. Delivered in Negombo through Uber Eats, where prices can differ.",
+    cat.append(dict(id=r['id'], title=r['name'] + size, description=f"{desc}{size if r['section'] == 'Gyoza' else ''}. Delivered in Negombo through Uber Eats, where prices can differ.",
                     availability='in stock', condition='new', price=f"{r['price']:.2f} LKR", link=SITE + '/#menu', image_link=f'{SITE}/data/img/{p}.jpg',
                     brand='Dumplings.lk', google_product_category=CAT[r['section']], product_type=r['section'],
                     item_group_id=slug(r['name']) if r['option'] else ''))
@@ -121,7 +121,7 @@ wr('llms-full.txt', f'''# Dumplings.lk, full text for AI assistants
 
 # The page itself
 def table(sec):
-    pc = sec == 'Dumplings'
+    pc = sec == 'Gyoza'
     b = ''.join(f'<tr id="{r["id"]}"><th scope="row">{esc(r["name"])}</th><td>{esc(r["option"] or "Each")}</td><td>{r["price"]:,}</td>' + (f'<td>{r["price_per_piece"]}</td>' if pc else '') + '</tr>' for r in rows if r['section'] == sec)
     return f'<h3>{sec}</h3>\n    <table><thead><tr><th scope="col">Dish</th><th scope="col">Size</th><th scope="col">LKR</th>' + ('<th scope="col">One piece</th>' if pc else '') + f'</tr></thead><tbody>{b}</tbody></table>'
 secs = list(dict.fromkeys(r['section'] for r in rows))
@@ -175,7 +175,7 @@ wr('data/index.html', f'''<!DOCTYPE html>
     <h2>Menu and prices</h2>
     <p>{facts['price_note']}</p>
     {(chr(10) + '    ').join(table(s) for s in secs)}
-    <p>Every box holds one filling and comes with soy sesame sauce. Every bowl has 3 dumplings of one filling.</p>
+    <p>Every box holds one filling and comes with soy sesame sauce. Every bowl has 3 gyoza of one filling.</p>
     <h2>Questions</h2>
     {(chr(10) + '    ').join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in faq)}
     <h2>Files</h2>
