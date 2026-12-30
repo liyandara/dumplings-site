@@ -1,16 +1,16 @@
 id,section,name,option,description,price,price_per_piece,currency,available
-naughty-veggie-5-pcs,Dumplings,Naughty Veggie,5 pcs,"Veggie dumplings with chilli, pan fried, with soy sesame sauce",1000,200,LKR,True
-naughty-veggie-10-pcs,Dumplings,Naughty Veggie,10 pcs,"Veggie dumplings with chilli, pan fried, with soy sesame sauce",1900,190,LKR,True
-naughty-veggie-15-pcs,Dumplings,Naughty Veggie,15 pcs,"Veggie dumplings with chilli, pan fried, with soy sesame sauce",2750,183,LKR,True
-chick-magnet-5-pcs,Dumplings,Chick Magnet,5 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",1100,220,LKR,True
-chick-magnet-10-pcs,Dumplings,Chick Magnet,10 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",2000,200,LKR,True
-chick-magnet-15-pcs,Dumplings,Chick Magnet,15 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",2900,193,LKR,True
-hot-chicks-5-pcs,Dumplings,Hot Chicks,5 pcs,"Spicy ginger chicken dumplings, pan fried, with soy sesame sauce",1150,230,LKR,True
-hot-chicks-10-pcs,Dumplings,Hot Chicks,10 pcs,"Spicy ginger chicken dumplings, pan fried, with soy sesame sauce",2100,210,LKR,True
-hot-chicks-15-pcs,Dumplings,Hot Chicks,15 pcs,"Spicy ginger chicken dumplings, pan fried, with soy sesame sauce",3050,203,LKR,True
-prawn-star-5-pcs,Dumplings,Prawn Star,5 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",1250,250,LKR,True
-prawn-star-10-pcs,Dumplings,Prawn Star,10 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",2300,230,LKR,True
-prawn-star-15-pcs,Dumplings,Prawn Star,15 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",3350,223,LKR,True
+naughty-veggie-6-pcs,Dumplings,Naughty Veggie,6 pcs,"Veggie dumplings with chilli, pan fried, with soy sesame sauce",1850,308,LKR,True
+naughty-veggie-10-pcs,Dumplings,Naughty Veggie,10 pcs,"Veggie dumplings with chilli, pan fried, with soy sesame sauce",3250,325,LKR,True
+naughty-veggie-12-pcs,Dumplings,Naughty Veggie,12 pcs,"Veggie dumplings with chilli, pan fried, with soy sesame sauce",3550,296,LKR,True
+chick-magnet-6-pcs,Dumplings,Chick Magnet,6 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",1950,325,LKR,True
+chick-magnet-10-pcs,Dumplings,Chick Magnet,10 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",3450,345,LKR,True
+chick-magnet-12-pcs,Dumplings,Chick Magnet,12 pcs,"Chicken dumplings, pan fried, with soy sesame sauce",3750,312,LKR,True
+hot-chicks-6-pcs,Dumplings,Hot Chicks,6 pcs,"Spicy ginger chicken dumplings, pan fried, with soy sesame sauce",2050,342,LKR,True
+hot-chicks-10-pcs,Dumplings,Hot Chicks,10 pcs,"Spicy ginger chicken dumplings, pan fried, with soy sesame sauce",3650,365,LKR,True
+hot-chicks-12-pcs,Dumplings,Hot Chicks,12 pcs,"Spicy ginger chicken dumplings, pan fried, with soy sesame sauce",3950,329,LKR,True
+prawn-star-6-pcs,Dumplings,Prawn Star,6 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",2150,358,LKR,True
+prawn-star-10-pcs,Dumplings,Prawn Star,10 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",3850,385,LKR,True
+prawn-star-12-pcs,Dumplings,Prawn Star,12 pcs,"Prawn dumplings, pan fried, with soy sesame sauce",4150,346,LKR,True
 veg-out-rice-bowl,Dumpling bowls,Veg Out,Rice bowl,"Veggie dumplings, 3 pieces, on rice",1250,,LKR,True
 veg-out-noodle-bowl,Dumpling bowls,Veg Out,Noodle bowl,"Veggie dumplings, 3 pieces, on noodles",1350,,LKR,True
 chick-happens-rice-bowl,Dumpling bowls,Chick Happens,Rice bowl,"Chicken dumplings, 3 pieces, on rice",1350,,LKR,True
