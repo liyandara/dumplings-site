@@ -51,8 +51,8 @@ with open('data/menu.csv', 'w', newline='', encoding='utf8') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 
 # Product file in Meta's catalog format. Only dishes with a matching photo are listed.
-PIC = {'Naughty Vegan': 'gyoza-veggie', 'Chick Magnet': 'gyoza-chicken', 'Hot Chicks': 'gyoza-spicy', 'Prawn Star': 'gyoza-prawn',
-       'Rice bowl': 'bowl-rice', 'Noodle bowl': 'bowl-noodle', 'Cool Story Iced Latte': 'latte', 'Flat Out Flat White': 'flat-white', 'Passion Pop': 'soda'}
+PIC = {'Naughty Vegan': 'mixed', 'Chick Magnet': 'mixed', 'Hot Chicks': 'mixed', 'Prawn Star': 'mixed',
+       'Rice bowl': 'bowl-rice', 'Cool Story Iced Latte': 'latte', 'Flat Out Flat White': 'flat-white', 'Passion Pop': 'soda'}
 F = 'Food, Beverages & Tobacco > '
 CAT = {'Gyoza': F + 'Food Items > Prepared Foods', 'Gyoza bowls': F + 'Food Items > Prepared Foods',
        'Coffee and Milo': F + 'Beverages > Coffee', 'Sodas': F + 'Beverages > Soda'}
