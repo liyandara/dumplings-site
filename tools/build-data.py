@@ -25,8 +25,6 @@ for sec in kitchen['hasMenu']['hasMenuSection']:
         offers = it['offers'] if isinstance(it['offers'], list) else [it['offers']]
         for o in offers:
             name, opt = it['name'], o.get('name', '')
-            if name == 'Prawn Star, Prawn Crazy':
-                name = 'Prawn Star' if opt == '5 pcs' else 'Prawn Crazy'
             d = it.get('description', '')
             if opt.endswith('bowl'):
                 d = d.replace('rice or noodles', 'rice' if opt.startswith('Rice') else 'noodles')

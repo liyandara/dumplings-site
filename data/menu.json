@@ -1,6 +1,6 @@
 {
  "source": "https://dumplings.lk/data/",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "order_url": "https://www.ubereats.com/lk/store/dumplingslk/TJ5MIi8UVWiJhejtv5FWMg",
  "price_note": "These are Dumplings.lk's own list prices. Uber Eats prices can differ, and Uber Eats shows the final price and its fees before you pay.",
  "items": [
@@ -126,9 +126,9 @@
    "available": true
   },
   {
-   "id": "prawn-crazy-10-pcs",
+   "id": "prawn-star-10-pcs",
    "section": "Dumplings",
-   "name": "Prawn Crazy",
+   "name": "Prawn Star",
    "option": "10 pcs",
    "description": "Prawn dumplings, pan fried, with soy sesame sauce",
    "price": 2300,
@@ -137,9 +137,9 @@
    "available": true
   },
   {
-   "id": "prawn-crazy-15-pcs",
+   "id": "prawn-star-15-pcs",
    "section": "Dumplings",
-   "name": "Prawn Crazy",
+   "name": "Prawn Star",
    "option": "15 pcs",
    "description": "Prawn dumplings, pan fried, with soy sesame sauce",
    "price": 3350,

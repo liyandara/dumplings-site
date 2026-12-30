@@ -1,6 +1,6 @@
 # Dumplings.lk, full text for AI assistants
 
-> Everything on https://dumplings.lk in one file. Updated 2026-12-29. The short version is https://dumplings.lk/llms.txt
+> Everything on https://dumplings.lk in one file. Updated 2026-12-30. The short version is https://dumplings.lk/llms.txt
 
 ## Facts
 
@@ -26,8 +26,8 @@
 - Ginger Ninja Chicken, 10 pcs: LKR 2,050. Ginger chicken dumplings, pan fried, with soy sesame sauce
 - Ginger Ninja Chicken, 15 pcs: LKR 3,050. Ginger chicken dumplings, pan fried, with soy sesame sauce
 - Prawn Star, 5 pcs: LKR 1,250. Prawn dumplings, pan fried, with soy sesame sauce
-- Prawn Crazy, 10 pcs: LKR 2,300. Prawn dumplings, pan fried, with soy sesame sauce
-- Prawn Crazy, 15 pcs: LKR 3,350. Prawn dumplings, pan fried, with soy sesame sauce
+- Prawn Star, 10 pcs: LKR 2,300. Prawn dumplings, pan fried, with soy sesame sauce
+- Prawn Star, 15 pcs: LKR 3,350. Prawn dumplings, pan fried, with soy sesame sauce
 - Veg Out, Rice bowl: LKR 1,250. Veggie dumplings, 3 pieces, on rice
 - Veg Out, Noodle bowl: LKR 1,350. Veggie dumplings, 3 pieces, on noodles
 - Chick Happens, Rice bowl: LKR 1,350. Chicken dumplings, 3 pieces, on rice
@@ -124,7 +124,7 @@ Kochchi Veggie | - | 190 | 183
 Chick Magnet, chicken | 220 | 200 | 193
 Kochchi Kick, spicy chicken | 230 | 210 | 203
 Ginger Ninja, ginger chicken | - | 205 | 203
-Prawn Star, Prawn Crazy | 250 | 230 | 223
+Prawn Star, prawn | 250 | 230 | 223
 
 These are our menu prices in LKR divided by the number of dumplings, to the nearest rupee. We sell them by the box, not one by one, and Uber Eats prices can differ.
 
@@ -205,9 +205,9 @@ Chicken with chilli. Order it with something cold. 5 for LKR 1,150, 10 for LKR 2
 
 Chicken with ginger, for people who like warmth more than fire. It comes in 10 for LKR 2,050 and 15 for LKR 3,050.
 
-### Prawn Star and Prawn Crazy
+### Prawn Star
 
-The same prawn filling in both: Prawn Star is 5 pieces for LKR 1,250, and Prawn Crazy is 10 for LKR 2,300 or 15 for LKR 3,350.
+The prawn one. It comes in 5 for LKR 1,250, 10 for LKR 2,300 and 15 for LKR 3,350.
 
 ### Two people, two tastes?
 
