@@ -52,7 +52,7 @@ with open('data/menu.csv', 'w', newline='', encoding='utf8') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 
 # Product file in Meta's catalog format. Only dishes with a matching photo are listed.
-PIC = {'Naughty Veggie': 'veggie', 'Chick Magnet': 'chicken', 'Hot Stuff': 'spicy', 'Ginger Ninja Chicken': 'ginger',
+PIC = {'Naughty Veggie': 'veggie', 'Chick Magnet': 'chicken', 'Hot Chick': 'spicy',
        'Rice bowl': 'bowl-rice', 'Noodle bowl': 'bowl-noodle', 'Cool Story Iced Latte': 'latte', 'Flat Out Flat White': 'flat-white', 'Passion Pop': 'soda'}
 F = 'Food, Beverages & Tobacco > '
 CAT = {'Dumplings': F + 'Food Items > Prepared Foods', 'Dumpling bowls': F + 'Food Items > Prepared Foods',
@@ -133,7 +133,7 @@ page = {"@context": "https://schema.org", "@type": "WebPage", "name": T, "url": 
 L = lambda x: '<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>'
 fact_rows = [('Name', 'Dumplings.lk'), ('What it is', 'Delivery-only kitchen, no shop or seating'), ('Where', 'Negombo, Sri Lanka'), ('Hours', '11am to 11pm, every day'),
              ('Order', f'<a href="{ORDER}">Uber Eats</a>'), ('Phone and WhatsApp', '+94 77 543 2432'), ('Food', 'Pan fried gyoza-style dumplings, dumpling bowls, coffee, sodas'),
-             ('Fillings', 'Veggie, chicken, spicy chicken, ginger chicken, prawn'), ('Facebook', f'<a href="{facts["facebook"]}">facebook.com/dumplings.lk</a>'), ('Old Uber Eats name', 'Dumpling Delight - Negombo')]
+             ('Fillings', 'Veggie, chicken, spicy ginger chicken, prawn'), ('Facebook', f'<a href="{facts["facebook"]}">facebook.com/dumplings.lk</a>'), ('Old Uber Eats name', 'Dumpling Delight - Negombo')]
 files = [('/data/menu.json', 'Menu, JSON'), ('/data/menu.csv', 'Menu, CSV'), ('/data/facts.json', 'Facts and questions, JSON'), ('/data/meta-catalog.csv', 'Product file, Meta catalog format'),
          ('/llms.txt', 'Short summary for AI assistants'), ('/llms-full.txt', 'Full text of the site'), ('/sitemap.xml', 'Sitemap')]
 wr('data/index.html', f'''<!DOCTYPE html>
