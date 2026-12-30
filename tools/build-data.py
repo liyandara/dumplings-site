@@ -29,7 +29,7 @@ for sec in kitchen['hasMenu']['hasMenuSection']:
             if opt.endswith('bowl'):
                 d = d.replace('rice or noodles', 'rice' if opt.startswith('Rice') else 'noodles')
             rows.append(dict(id=slug(f'{name} {opt}'), section=sec['name'], name=name, option=opt, description=d,
-                             price=o['price'], price_per_piece=round(o['price'] / int(opt.split()[0])) if opt.endswith(' pcs') else '', currency='LKR', available=True))
+                             price=o['price'], price_per_piece=int(o['price'] / int(opt.split()[0]) + .5) if opt.endswith(' pcs') else '', currency='LKR', available=True))
 assert len({r['id'] for r in rows}) == len(rows)
 # Every price here must also be on the page people read
 seen = {int(x.replace(',', '')) for x in re.findall(r'<(?:td|dd)[^>]*>([\d,]+)</', home)}
