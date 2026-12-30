@@ -245,7 +245,7 @@ A bowl has 3 dumplings on rice or noodles. It fills you up for less than 10 dump
 
 ### Feeding a group
 
-Count 5 dumplings each for a snack and 10 each for dinner. These mixes work out at 5 each:
+Count 5 dumplings each for a snack and 10 each for dinner. For ten people, that is 50 for a snack or 100 for dinner. These mixes work out at 5 each:
 
 Guests | Order | Total
 5 | 15 chicken and 10 prawn | 5,200
@@ -268,7 +268,9 @@ We deliver dumpling bowls in Negombo from 11am to 11pm, ordered on Uber Eats.
 
 Both bowls come with 3 pan fried dumplings of one filling. The rice bowl is steamed rice with soy sesame sauce. The noodle bowl is noodles in soy sesame broth, and costs LKR 100 more. Pick rice when you want the dumplings to lead, and noodles when you want something to slurp.
 
-### The prices
+### What does a bowl cost?
+
+A rice bowl is LKR 1,250 to 1,500 and a noodle bowl is LKR 1,350 to 1,600. The filling sets the price.
 
 Bowl | Rice | Noodle
 Veg Out, veggie | 1,250 | 1,350
@@ -516,9 +518,9 @@ Veg Out Party | 3 veggie rice bowls | 2,500
 
 Prices are in LKR and can differ on Uber Eats, which shows the final price before you pay. The box of 5 veggie dumplings is sold out at the moment.
 
-### If your diet is strict
+### What should I ask before ordering without egg or milk?
 
-We also cook meat and seafood. If you are vegan, or you need to avoid egg, dairy, gluten or sesame, message us before you order and we will tell you what is in the dish.
+Ask about three things: the wrapper, the filling and the sauce. Then ask if the pan is shared, because we also cook meat and seafood. If you are vegan, or you need to avoid egg, milk, gluten or sesame, message us before you order and we will tell you what is in the dish.
 
 ### For a mixed table
 
