@@ -142,7 +142,7 @@
    "name": "Veg Out",
    "option": "Rice bowl",
    "description": "Veggie gyoza, 3 pieces, on rice",
-   "price": 1250,
+   "price": 2000,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -153,7 +153,7 @@
    "name": "Veg Out",
    "option": "Noodle bowl",
    "description": "Veggie gyoza, 3 pieces, on noodles",
-   "price": 1350,
+   "price": 2000,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -164,7 +164,7 @@
    "name": "Chick Happens",
    "option": "Rice bowl",
    "description": "Chicken gyoza, 3 pieces, on rice",
-   "price": 1350,
+   "price": 2250,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -175,29 +175,7 @@
    "name": "Chick Happens",
    "option": "Noodle bowl",
    "description": "Chicken gyoza, 3 pieces, on noodles",
-   "price": 1450,
-   "price_per_piece": "",
-   "currency": "LKR",
-   "available": true
-  },
-  {
-   "id": "hot-cluck-rice-bowl",
-   "section": "Gyoza bowls",
-   "name": "Hot Cluck",
-   "option": "Rice bowl",
-   "description": "Spicy chicken gyoza, 3 pieces, on rice",
-   "price": 1400,
-   "price_per_piece": "",
-   "currency": "LKR",
-   "available": true
-  },
-  {
-   "id": "hot-cluck-noodle-bowl",
-   "section": "Gyoza bowls",
-   "name": "Hot Cluck",
-   "option": "Noodle bowl",
-   "description": "Spicy chicken gyoza, 3 pieces, on noodles",
-   "price": 1500,
+   "price": 2250,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -208,7 +186,7 @@
    "name": "Prawn to Be Wild",
    "option": "Rice bowl",
    "description": "Prawn gyoza, 3 pieces, on rice",
-   "price": 1500,
+   "price": 2500,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -219,17 +197,6 @@
    "name": "Prawn to Be Wild",
    "option": "Noodle bowl",
    "description": "Prawn gyoza, 3 pieces, on noodles",
-   "price": 1600,
-   "price_per_piece": "",
-   "currency": "LKR",
-   "available": true
-  },
-  {
-   "id": "veg-out-party",
-   "section": "Gyoza bowls",
-   "name": "Veg Out Party",
-   "option": "",
-   "description": "3 veggie gyoza rice bowls",
    "price": 2500,
    "price_per_piece": "",
    "currency": "LKR",
@@ -241,7 +208,7 @@
    "name": "Wakey Wakey Americano",
    "option": "",
    "description": "",
-   "price": 750,
+   "price": 920,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -252,7 +219,7 @@
    "name": "Love You a Latte",
    "option": "",
    "description": "",
-   "price": 900,
+   "price": 920,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -263,7 +230,7 @@
    "name": "Flat Out Flat White",
    "option": "",
    "description": "",
-   "price": 900,
+   "price": 920,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -274,7 +241,7 @@
    "name": "Foam Sweet Foam Cappuccino",
    "option": "",
    "description": "",
-   "price": 900,
+   "price": 920,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -285,7 +252,7 @@
    "name": "Cuddle Cup Hot KitKat",
    "option": "",
    "description": "",
-   "price": 900,
+   "price": 920,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -296,7 +263,7 @@
    "name": "Cool Story Iced Latte",
    "option": "",
    "description": "",
-   "price": 950,
+   "price": 1120,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -307,7 +274,7 @@
    "name": "Sweet Talk Iced Condensed Milk Coffee",
    "option": "",
    "description": "",
-   "price": 1000,
+   "price": 1120,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -318,7 +285,7 @@
    "name": "Chill, Machan Iced Coffee",
    "option": "",
    "description": "",
-   "price": 1100,
+   "price": 1120,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -340,7 +307,7 @@
    "name": "Passion Pop",
    "option": "",
    "description": "Passion fruit and lime",
-   "price": 750,
+   "price": 1120,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -351,7 +318,7 @@
    "name": "Ginger Zinger",
    "option": "",
    "description": "Ginger and lime",
-   "price": 750,
+   "price": 1120,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true
@@ -362,7 +329,7 @@
    "name": "Melon Drama",
    "option": "",
    "description": "Watermelon and mint",
-   "price": 650,
+   "price": 1120,
    "price_per_piece": "",
    "currency": "LKR",
    "available": true

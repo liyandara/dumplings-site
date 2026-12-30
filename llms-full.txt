@@ -27,27 +27,24 @@
 - Prawn Star, 6 pcs: LKR 2,150. Prawn gyoza, pan fried, with soy sesame sauce
 - Prawn Star, 10 pcs: LKR 3,850. Prawn gyoza, pan fried, with soy sesame sauce
 - Prawn Star, 12 pcs: LKR 4,150. Prawn gyoza, pan fried, with soy sesame sauce
-- Veg Out, Rice bowl: LKR 1,250. Veggie gyoza, 3 pieces, on rice
-- Veg Out, Noodle bowl: LKR 1,350. Veggie gyoza, 3 pieces, on noodles
-- Chick Happens, Rice bowl: LKR 1,350. Chicken gyoza, 3 pieces, on rice
-- Chick Happens, Noodle bowl: LKR 1,450. Chicken gyoza, 3 pieces, on noodles
-- Hot Cluck, Rice bowl: LKR 1,400. Spicy chicken gyoza, 3 pieces, on rice
-- Hot Cluck, Noodle bowl: LKR 1,500. Spicy chicken gyoza, 3 pieces, on noodles
-- Prawn to Be Wild, Rice bowl: LKR 1,500. Prawn gyoza, 3 pieces, on rice
-- Prawn to Be Wild, Noodle bowl: LKR 1,600. Prawn gyoza, 3 pieces, on noodles
-- Veg Out Party: LKR 2,500. 3 veggie gyoza rice bowls
-- Wakey Wakey Americano: LKR 750
-- Love You a Latte: LKR 900
-- Flat Out Flat White: LKR 900
-- Foam Sweet Foam Cappuccino: LKR 900
-- Cuddle Cup Hot KitKat: LKR 900
-- Cool Story Iced Latte: LKR 950
-- Sweet Talk Iced Condensed Milk Coffee: LKR 1,000
-- Chill, Machan Iced Coffee: LKR 1,100
+- Veg Out, Rice bowl: LKR 2,000. Veggie gyoza, 3 pieces, on rice
+- Veg Out, Noodle bowl: LKR 2,000. Veggie gyoza, 3 pieces, on noodles
+- Chick Happens, Rice bowl: LKR 2,250. Chicken gyoza, 3 pieces, on rice
+- Chick Happens, Noodle bowl: LKR 2,250. Chicken gyoza, 3 pieces, on noodles
+- Prawn to Be Wild, Rice bowl: LKR 2,500. Prawn gyoza, 3 pieces, on rice
+- Prawn to Be Wild, Noodle bowl: LKR 2,500. Prawn gyoza, 3 pieces, on noodles
+- Wakey Wakey Americano: LKR 920
+- Love You a Latte: LKR 920
+- Flat Out Flat White: LKR 920
+- Foam Sweet Foam Cappuccino: LKR 920
+- Cuddle Cup Hot KitKat: LKR 920
+- Cool Story Iced Latte: LKR 1,120
+- Sweet Talk Iced Condensed Milk Coffee: LKR 1,120
+- Chill, Machan Iced Coffee: LKR 1,120
 - School's Out Iced Milo: LKR 1,250
-- Passion Pop: LKR 750. Passion fruit and lime
-- Ginger Zinger: LKR 750. Ginger and lime
-- Melon Drama: LKR 650. Watermelon and mint
+- Passion Pop: LKR 1,120. Passion fruit and lime
+- Ginger Zinger: LKR 1,120. Ginger and lime
+- Melon Drama: LKR 1,120. Watermelon and mint
 - Bottled soft drink: LKR 250. Chilled bottled soft drink
 
 ## Questions
@@ -108,8 +105,7 @@ Staying in a hotel? Put the hotel name and your room number in the delivery note
 - 6 dumplings: LKR 1,850 to 2,150
 - 10 dumplings: LKR 3,250 to 3,850
 - 12 dumplings: LKR 3,550 to 4,150
-- Rice bowls: LKR 1,250 to 1,500
-- Noodle bowls: LKR 1,350 to 1,600
+- Rice and noodle bowls: LKR 2,000 to 2,500
 
 You pay the price of your food on Uber Eats, which can differ from this list, plus the delivery and service fees Uber sets. The app shows the full total before you place the order. Ordering for two or more? Put it all in one order, and you pay for delivery once.
 
@@ -220,8 +216,8 @@ As a rule of thumb: 6 dumplings is a snack, 10 is dinner for one hungry person, 
 
 Who is eating | Order | Price from
 One, small hunger | 6 pcs | 1,850
-One, dinner | 10 pcs, or 1 bowl and a soft drink | 1,500
-Two people | 2 bowls, or 12 pcs and a bowl | 2,500
+One, dinner | 10 pcs, or 1 bowl and a soft drink | 2,250
+Two people | 2 bowls, or 12 pcs and a bowl | 4,000
 Four people, lighter dinner | 24 pcs: 12 each of two fillings | 7,300
 Four people, full dinner | 36 pcs: 12 each of three fillings | 11,250
 
@@ -233,15 +229,15 @@ A bowl and a drink, or a box of 10, is dinner for one. No plate, no pan, no shar
 
 You want | Order | Total
 Hungry | 10 Chick Magnet | 3,450
-Warm rice | Chick Happens rice bowl and a Passion Pop | 2,100
-No meat | Veg Out noodle bowl and a Ginger Zinger | 2,100
+Warm rice | Chick Happens rice bowl and a Passion Pop | 3,370
+No meat | Veg Out noodle bowl and a Ginger Zinger | 3,120
 Light | 6 Chick Magnet and a bottled soft drink | 2,200
 
 Totals are in LKR from our menu, before Uber's fees. Ordered 10 and stopped at six? See how to keep and reheat the rest.
 
 ### When a bowl is the better order
 
-A bowl has 3 dumplings on rice or noodles. It fills you up for less than 10 dumplings: rice bowls start at LKR 1,250 and noodle bowls at LKR 1,350.
+A bowl has 3 dumplings on rice or noodles. It fills you up for less than 10 dumplings: rice and noodle bowls start at LKR 2,000.
 
 ### Feeding a group
 
@@ -266,17 +262,16 @@ Source: https://dumplings.lk/articles/how-many-dumplings-per-person.html
 
 We deliver dumpling bowls in Negombo from 11am to 11pm, ordered on Uber Eats.
 
-Both bowls come with 3 pan fried dumplings of one filling. The rice bowl is steamed rice with soy sesame sauce. The noodle bowl is noodles in soy sesame broth, and costs LKR 100 more. Pick rice when you want the dumplings to lead, and noodles when you want something to slurp.
+Both bowls come with 3 pan fried dumplings of one filling. The rice bowl is steamed rice with soy sesame sauce. The noodle bowl is noodles in soy sesame broth. Both cost the same. Pick rice when you want the dumplings to lead, and noodles when you want something to slurp.
 
 ### What does a bowl cost?
 
-A rice bowl is LKR 1,250 to 1,500 and a noodle bowl is LKR 1,350 to 1,600. The filling sets the price.
+A bowl is LKR 2,000 to 2,500, with rice or with noodles. The filling sets the price.
 
-Bowl | Rice | Noodle
-Veg Out, veggie | 1,250 | 1,350
-Chick Happens, chicken | 1,350 | 1,450
-Hot Cluck, spicy chicken | 1,400 | 1,500
-Prawn to Be Wild, prawn | 1,500 | 1,600
+Bowl | Rice or noodles
+Veg Out, veggie | 2,000
+Chick Happens, chicken | 2,250
+Prawn to Be Wild, prawn | 2,500
 
 Prices are in LKR and can differ on Uber Eats, which shows the final price before you pay.
 
@@ -286,11 +281,7 @@ Rice holds its shape for longer. Noodles keep soaking up broth on the way, so ea
 
 ### Bowl or a box of 10?
 
-If you want dumplings and nothing else, 10 pieces is the better order. If you want a full plate for one person, a bowl costs less than any of our boxes.
-
-### Three veggie rice bowls together
-
-Veg Out Party is three Veg Out rice bowls for LKR 2,500. Ordered one by one, they would be LKR 3,750.
+If you want dumplings and nothing else, 10 pieces is the better order. If you want a full plate for one person, a bowl costs less than any box of 10.
 
 Allergy? Message us on WhatsApp before you order.
 
@@ -315,7 +306,7 @@ Totals are in LKR for the food, from our own menu. Prices on Uber Eats can diffe
 
 ### Office lunch
 
-For lunch, a bowl each is easier than sharing: three dumplings on rice or noodles, one bowl for one person. Ten rice bowls, five chicken and five veggie, come to LKR 13,000. We start cooking at 11am, so send the list in the morning. The bowl page helps people choose.
+For lunch, a bowl each is easier than sharing: three dumplings on rice or noodles, one bowl for one person. Ten rice bowls, five chicken and five veggie, come to LKR 21,250. We start cooking at 11am, so send the list in the morning. The bowl page helps people choose.
 
 ### A children's party
 
@@ -343,8 +334,8 @@ The order | What you get | Total
 Lighter, 24 pieces | 12 chicken and 12 veggie | 7,300
 Full, 36 pieces | 12 chicken, 12 spicy chicken and 12 veggie | 11,250
 Full, with prawn | 12 chicken, 12 veggie and 12 prawn | 11,450
-One bowl each | 2 chicken and 2 veggie rice bowls | 5,200
-Boxes and a bowl | 12 chicken, 12 prawn and 1 veggie noodle bowl | 9,250
+One bowl each | 2 chicken and 2 veggie rice bowls | 8,500
+Boxes and a bowl | 12 chicken, 12 prawn and 1 veggie noodle bowl | 9,900
 
 Totals are in LKR for the food only. Uber Eats adds its own fees and shows them before you pay.
 
@@ -358,7 +349,7 @@ Put everything in one order. It arrives together, and you pay the delivery fee o
 
 ### Drinks
 
-Four bottled soft drinks add LKR 1,000. Four Passion Pops or Ginger Zingers add LKR 3,000.
+Four bottled soft drinks add LKR 1,000. Four Passion Pops or Ginger Zingers add LKR 4,480.
 
 Allergy? Message us on WhatsApp before you order.
 
@@ -403,7 +394,7 @@ Looking for late night food in Negombo? Our kitchen takes orders on Uber Eats un
 
 ### What to order late
 - Something small: 6 Chick Magnet, LKR 1,950.
-- A full plate for one: a rice bowl, from LKR 1,250.
+- A full plate for one: a rice bowl, from LKR 2,000.
 - Two people back from the beach: 12 dumplings, from LKR 3,550.
 
 ### Just landed?
@@ -426,14 +417,14 @@ Source: https://dumplings.lk/articles/late-dinner-delivery-negombo.html
 
 29 December 2026
 
-We deliver iced coffee in Negombo from 11am to 11pm, every day. There are three: an iced latte for LKR 950, an iced condensed milk coffee for 1,000 and our Chill, Machan iced coffee for 1,100. Order on Uber Eats, on the same menu as the dumplings and bowls.
+We deliver iced coffee in Negombo from 11am to 11pm, every day. There are three, at LKR 1,120 each: an iced latte, an iced condensed milk coffee and our Chill, Machan iced coffee. Order on Uber Eats, on the same menu as the dumplings and bowls.
 
 ### Cold coffee and Milo
 
 Drink | Good with | Price
-Cool Story Iced Latte | Chicken dumplings | 950
-Sweet Talk Iced Condensed Milk Coffee | Spicy chicken | 1,000
-Chill, Machan Iced Coffee | Any bowl | 1,100
+Cool Story Iced Latte | Chicken dumplings | 1,120
+Sweet Talk Iced Condensed Milk Coffee | Spicy chicken | 1,120
+Chill, Machan Iced Coffee | Any bowl | 1,120
 School’s Out Iced Milo | Children, and grown-ups who still like it | 1,250
 
 ### Which iced coffee should I order?
@@ -441,16 +432,16 @@ School’s Out Iced Milo | Children, and grown-ups who still like it | 1,250
 - Sweet: Sweet Talk, made with condensed milk.
 - No coffee at all: School’s Out, the iced Milo.
 
-Rather have it hot? Americano is 750, and latte, flat white and cappuccino are 900 each.
+Rather have it hot? Americano, latte, flat white, cappuccino and hot KitKat are 920 each.
 
 ### Sodas
 
 With spicy dumplings, order something milky or something fizzy. With prawn, go for citrus.
 
 Drink | Taste | Price
-Passion Pop | Passion fruit and lime | 750
-Ginger Zinger | Ginger and lime | 750
-Melon Drama | Watermelon and mint | 650
+Passion Pop | Passion fruit and lime | 1,120
+Ginger Zinger | Ginger and lime | 1,120
+Melon Drama | Watermelon and mint | 1,120
 Bottled soft drink | Your usual | 250
 
 Prices are in LKR and can differ on Uber Eats, which shows the final price before you pay.
@@ -507,15 +498,14 @@ Source: https://dumplings.lk/articles/how-to-keep-dumplings-crisp.html
 
 29 December 2026
 
-You can order a dinner without meat in Negombo from LKR 1,250, delivered from 11am to 11pm. We have veggie dumplings, a rice bowl, a noodle bowl and a set of three bowls to share. All of them have a vegetable filling.
+You can order a dinner without meat in Negombo from LKR 1,850, delivered from 11am to 11pm. We have veggie dumplings, a rice bowl and a noodle bowl. All of them have a vegetable filling.
 
 Dish | What it is | Price
 Naughty Veggie, 6 pcs | Veggie dumplings with a chilli kick | 1,850
 Naughty Veggie, 10 pcs | The same, a dinner for one | 3,250
 Naughty Veggie, 12 pcs | The same, for sharing | 3,550
-Veg Out Rice Bowl | 3 veggie dumplings on rice | 1,250
-Veg Out Noodle Bowl | 3 veggie dumplings on noodles | 1,350
-Veg Out Party | 3 veggie rice bowls | 2,500
+Veg Out Rice Bowl | 3 veggie dumplings on rice | 2,000
+Veg Out Noodle Bowl | 3 veggie dumplings on noodles | 2,000
 
 Prices are in LKR and can differ on Uber Eats, which shows the final price before you pay.
 

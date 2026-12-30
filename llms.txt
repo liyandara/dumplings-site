@@ -25,23 +25,21 @@
 - Chick Magnet (Chicken): 6 pcs 1,950, 10 pcs 3,450, 12 pcs 3,750
 - Hot Chicks (Spicy ginger chicken): 6 pcs 2,050, 10 pcs 3,650, 12 pcs 3,950
 - Prawn Star (Prawn): 6 pcs 2,150, 10 pcs 3,850, 12 pcs 4,150
-- Veg Out (Veggie gyoza bowl): rice 1,250, noodles 1,350
-- Chick Happens (Chicken gyoza bowl): rice 1,350, noodles 1,450
-- Hot Cluck (Spicy chicken gyoza bowl): rice 1,400, noodles 1,500
-- Prawn to Be Wild (Prawn gyoza bowl): rice 1,500, noodles 1,600
-- Veg Out Party: 3 veggie rice bowls 2,500
-- Wakey Wakey Americano: 750
-- Love You a Latte: 900
-- Flat Out Flat White: 900
-- Foam Sweet Foam Cappuccino: 900
-- Cuddle Cup Hot KitKat: 900
-- Cool Story Iced Latte: 950
-- Sweet Talk Iced Condensed Milk Coffee: 1,000
-- Chill, Machan Iced Coffee: 1,100
+- Veg Out (Veggie gyoza bowl): rice or noodles 2,000
+- Chick Happens (Chicken gyoza bowl): rice or noodles 2,250
+- Prawn to Be Wild (Prawn gyoza bowl): rice or noodles 2,500
+- Wakey Wakey Americano: 920
+- Love You a Latte: 920
+- Flat Out Flat White: 920
+- Foam Sweet Foam Cappuccino: 920
+- Cuddle Cup Hot KitKat: 920
+- Cool Story Iced Latte: 1,120
+- Sweet Talk Iced Condensed Milk Coffee: 1,120
+- Chill, Machan Iced Coffee: 1,120
 - School's Out Iced Milo: 1,250
-- Passion Pop (Passion fruit and lime): 750
-- Ginger Zinger (Ginger and lime): 750
-- Melon Drama (Watermelon and mint): 650
+- Passion Pop (Passion fruit and lime): 1,120
+- Ginger Zinger (Ginger and lime): 1,120
+- Melon Drama (Watermelon and mint): 1,120
 - Bottled soft drink: 250
 
 ## Pages
