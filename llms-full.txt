@@ -20,9 +20,9 @@
 - Chick Magnet, 5 pcs: LKR 1,100. Chicken dumplings, pan fried, with soy sesame sauce
 - Chick Magnet, 10 pcs: LKR 2,000. Chicken dumplings, pan fried, with soy sesame sauce
 - Chick Magnet, 15 pcs: LKR 2,900. Chicken dumplings, pan fried, with soy sesame sauce
-- Hot Chick, 5 pcs: LKR 1,150. Spicy chicken dumplings, pan fried, with soy sesame sauce
-- Hot Chick, 10 pcs: LKR 2,100. Spicy chicken dumplings, pan fried, with soy sesame sauce
-- Hot Chick, 15 pcs: LKR 3,050. Spicy chicken dumplings, pan fried, with soy sesame sauce
+- Hot Stuff, 5 pcs: LKR 1,150. Spicy chicken dumplings, pan fried, with soy sesame sauce
+- Hot Stuff, 10 pcs: LKR 2,100. Spicy chicken dumplings, pan fried, with soy sesame sauce
+- Hot Stuff, 15 pcs: LKR 3,050. Spicy chicken dumplings, pan fried, with soy sesame sauce
 - Ginger Ninja Chicken, 10 pcs: LKR 2,050. Ginger chicken dumplings, pan fried, with soy sesame sauce
 - Ginger Ninja Chicken, 15 pcs: LKR 3,050. Ginger chicken dumplings, pan fried, with soy sesame sauce
 - Prawn Star, 5 pcs: LKR 1,250. Prawn dumplings, pan fried, with soy sesame sauce
@@ -122,7 +122,7 @@ One dumpling works out at LKR 183 to 250. The bigger the box, the less each one 
 Filling | Box of 5 | Box of 10 | Box of 15
 Naughty Veggie, veggie | - | 190 | 183
 Chick Magnet, chicken | 220 | 200 | 193
-Hot Chick, spicy chicken | 230 | 210 | 203
+Hot Stuff, spicy chicken | 230 | 210 | 203
 Ginger Ninja, ginger chicken | - | 205 | 203
 Prawn Star, prawn | 250 | 230 | 223
 
@@ -197,7 +197,7 @@ Vegetables, no meat, and the lowest price: 10 for LKR 1,900. It has kochchi, the
 
 The safe first order. Chicken, our mild one, easy for children. 5 for LKR 1,100, 10 for LKR 2,000.
 
-### Hot Chick
+### Hot Stuff
 
 Chicken with chilli. Order it with something cold. 5 for LKR 1,150, 10 for LKR 2,100.
 
@@ -322,7 +322,7 @@ For lunch, a bowl each is easier than sharing: three dumplings on rice or noodle
 
 ### A children's party
 
-Chick Magnet is the mild chicken one. Keep Naughty Veggie and Hot Chick for the grown-ups, because they have chilli. With cake on the table, three each is a fair start: two boxes of 15 Chick Magnet feed ten children for LKR 5,800.
+Chick Magnet is the mild chicken one. Keep Naughty Veggie and Hot Stuff for the grown-ups, because they have chilli. With cake on the table, three each is a fair start: two boxes of 15 Chick Magnet feed ten children for LKR 5,800.
 
 Let the dumplings cool a little, because the filling stays hot longer than the wrapper, and cut them up for small children. Ask the other parents about allergies, and tell us before you order.
 
@@ -353,7 +353,7 @@ Totals are in LKR for the food only. Uber Eats adds its own fees and shows them 
 
 ### With children
 
-Chick Magnet is the mild chicken one. Naughty Veggie and Hot Chick both have chilli, so keep those for the grown-ups.
+Chick Magnet is the mild chicken one. Naughty Veggie and Hot Stuff both have chilli, so keep those for the grown-ups.
 
 ### One order or two?
 

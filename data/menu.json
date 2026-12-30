@@ -60,9 +60,9 @@
    "available": true
   },
   {
-   "id": "hot-chick-5-pcs",
+   "id": "hot-stuff-5-pcs",
    "section": "Dumplings",
-   "name": "Hot Chick",
+   "name": "Hot Stuff",
    "option": "5 pcs",
    "description": "Spicy chicken dumplings, pan fried, with soy sesame sauce",
    "price": 1150,
@@ -71,9 +71,9 @@
    "available": true
   },
   {
-   "id": "hot-chick-10-pcs",
+   "id": "hot-stuff-10-pcs",
    "section": "Dumplings",
-   "name": "Hot Chick",
+   "name": "Hot Stuff",
    "option": "10 pcs",
    "description": "Spicy chicken dumplings, pan fried, with soy sesame sauce",
    "price": 2100,
@@ -82,9 +82,9 @@
    "available": true
   },
   {
-   "id": "hot-chick-15-pcs",
+   "id": "hot-stuff-15-pcs",
    "section": "Dumplings",
-   "name": "Hot Chick",
+   "name": "Hot Stuff",
    "option": "15 pcs",
    "description": "Spicy chicken dumplings, pan fried, with soy sesame sauce",
    "price": 3050,
