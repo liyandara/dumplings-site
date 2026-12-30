@@ -15,6 +15,7 @@
 
 ## Menu, prices in LKR
 
+- Naughty Veggie, 5 pcs: LKR 1,000. Veggie dumplings with chilli, pan fried, with soy sesame sauce
 - Naughty Veggie, 10 pcs: LKR 1,900. Veggie dumplings with chilli, pan fried, with soy sesame sauce
 - Naughty Veggie, 15 pcs: LKR 2,750. Veggie dumplings with chilli, pan fried, with soy sesame sauce
 - Chick Magnet, 5 pcs: LKR 1,100. Chicken dumplings, pan fried, with soy sesame sauce
@@ -48,7 +49,6 @@
 - Ginger Zinger: LKR 750. Ginger and lime
 - Melon Drama: LKR 650. Watermelon and mint
 - Bottled soft drink: LKR 250. Chilled bottled soft drink
-- Sold out at the moment: Naughty Veggie, 5 pcs
 
 ## Questions
 
@@ -105,7 +105,7 @@ We cook from 11am to 11pm, every day. Uber Eats decides which addresses a rider 
 Staying in a hotel? Put the hotel name and your room number in the delivery note, and tell the front desk that food is coming. More on ordering to a hotel.
 
 ### What do dumplings cost?
-- 5 dumplings: from LKR 1,100
+- 5 dumplings: LKR 1,000 to 1,250
 - 10 dumplings: LKR 1,900 to 2,300
 - 15 dumplings: LKR 2,750 to 3,350
 - Rice bowls: LKR 1,250 to 1,500
@@ -118,7 +118,7 @@ You pay the price of your food on Uber Eats, which can differ from this list, pl
 One dumpling works out at LKR 183 to 250. The bigger the box, the less each one costs.
 
 Filling | Box of 5 | Box of 10 | Box of 15
-Naughty Veggie, veggie | - | 190 | 183
+Naughty Veggie, veggie | 200 | 190 | 183
 Chick Magnet, chicken | 220 | 200 | 193
 Hot Chicks, spicy ginger chicken | 230 | 210 | 203
 Prawn Star, prawn | 250 | 230 | 223
@@ -170,7 +170,7 @@ Dip the soft side, so the base stays crisp. Ours come with soy sesame sauce. Min
 We pan fry gyoza-style dumplings in Negombo from 11am to 11pm and send them out through Uber Eats. There are four fillings: veggie, chicken, spicy ginger chicken and prawn.
 
 Box | From, LKR
-5 pieces | 1,100
+5 pieces | 1,000
 10 pieces | 1,900
 15 pieces | 2,750
 
@@ -188,7 +188,7 @@ First order? Pick chicken, our mild one. For heat, pick spicy ginger chicken. Fo
 
 ### Naughty Veggie
 
-Vegetables, no meat, and the lowest price: 10 for LKR 1,900. It has kochchi, the small, hot Sri Lankan chilli, so expect some heat.
+Vegetables, no meat, and the lowest price: 5 for LKR 1,000, 10 for LKR 1,900. It has kochchi, the small, hot Sri Lankan chilli, so expect some heat.
 
 ### Chick Magnet
 
@@ -219,7 +219,7 @@ As a rule of thumb: 5 dumplings is a snack, 10 is dinner for one hungry person, 
 ### A quick table
 
 Who is eating | Order | Price from
-One, small hunger | 5 pcs | 1,100
+One, small hunger | 5 pcs | 1,000
 One, dinner | 10 pcs, or 1 bowl and a soft drink | 1,500
 Two people | 15 pcs, or 10 pcs and a bowl | 2,750
 Four people, lighter dinner | 30 pcs: 15 each of two fillings | 5,650
@@ -510,13 +510,14 @@ Source: https://dumplings.lk/articles/how-to-keep-dumplings-crisp.html
 You can order a dinner without meat in Negombo from LKR 1,250, delivered from 11am to 11pm. We have veggie dumplings, a rice bowl, a noodle bowl and a set of three bowls to share. All of them have a vegetable filling.
 
 Dish | What it is | Price
-Naughty Veggie, 10 pcs | Veggie dumplings with a chilli kick | 1,900
+Naughty Veggie, 5 pcs | Veggie dumplings with a chilli kick | 1,000
+Naughty Veggie, 10 pcs | The same, a dinner for one | 1,900
 Naughty Veggie, 15 pcs | The same, for sharing | 2,750
 Veg Out Rice Bowl | 3 veggie dumplings on rice | 1,250
 Veg Out Noodle Bowl | 3 veggie dumplings on noodles | 1,350
 Veg Out Party | 3 veggie rice bowls | 2,500
 
-Prices are in LKR and can differ on Uber Eats, which shows the final price before you pay. The box of 5 veggie dumplings is sold out at the moment.
+Prices are in LKR and can differ on Uber Eats, which shows the final price before you pay.
 
 ### What should I ask before ordering without egg or milk?
 
