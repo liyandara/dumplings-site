@@ -15,24 +15,24 @@
 
 ## Menu, prices in LKR
 
-- Naughty Veggie, 6 pcs: LKR 1,850. Veggie gyoza with chilli, pan fried, with soy sesame sauce
-- Naughty Veggie, 10 pcs: LKR 3,250. Veggie gyoza with chilli, pan fried, with soy sesame sauce
-- Naughty Veggie, 12 pcs: LKR 3,550. Veggie gyoza with chilli, pan fried, with soy sesame sauce
-- Chick Magnet, 6 pcs: LKR 1,950. Chicken gyoza, pan fried, with soy sesame sauce
-- Chick Magnet, 10 pcs: LKR 3,450. Chicken gyoza, pan fried, with soy sesame sauce
-- Chick Magnet, 12 pcs: LKR 3,750. Chicken gyoza, pan fried, with soy sesame sauce
-- Hot Chicks, 6 pcs: LKR 2,050. Spicy ginger chicken gyoza, pan fried, with soy sesame sauce
-- Hot Chicks, 10 pcs: LKR 3,650. Spicy ginger chicken gyoza, pan fried, with soy sesame sauce
-- Hot Chicks, 12 pcs: LKR 3,950. Spicy ginger chicken gyoza, pan fried, with soy sesame sauce
-- Prawn Star, 6 pcs: LKR 2,150. Prawn gyoza, pan fried, with soy sesame sauce
-- Prawn Star, 10 pcs: LKR 3,850. Prawn gyoza, pan fried, with soy sesame sauce
-- Prawn Star, 12 pcs: LKR 4,150. Prawn gyoza, pan fried, with soy sesame sauce
-- Veg Out, Rice bowl: LKR 2,000. Veggie gyoza, 3 pieces, on rice
-- Veg Out, Noodle bowl: LKR 2,000. Veggie gyoza, 3 pieces, on noodles
-- Chick Happens, Rice bowl: LKR 2,250. Chicken gyoza, 3 pieces, on rice
-- Chick Happens, Noodle bowl: LKR 2,250. Chicken gyoza, 3 pieces, on noodles
-- Prawn to Be Wild, Rice bowl: LKR 2,500. Prawn gyoza, 3 pieces, on rice
-- Prawn to Be Wild, Noodle bowl: LKR 2,500. Prawn gyoza, 3 pieces, on noodles
+- Naughty Vegan, 6 pcs: LKR 1,850. Veggie gyoza with chilli, pan fried, with soy sesame sauce. Our kitchen also cooks meat and seafood. Allergic to egg or milk, or strictly vegan? Ask us before you order.
+- Naughty Vegan, 10 pcs: LKR 3,250. Veggie gyoza with chilli, pan fried, with soy sesame sauce. Our kitchen also cooks meat and seafood. Allergic to egg or milk, or strictly vegan? Ask us before you order.
+- Naughty Vegan, 12 pcs: LKR 3,550. Veggie gyoza with chilli, pan fried, with soy sesame sauce. Our kitchen also cooks meat and seafood. Allergic to egg or milk, or strictly vegan? Ask us before you order.
+- Chick Magnet, 6 pcs: LKR 1,950. Chicken gyoza, pan fried, with soy sesame sauce.
+- Chick Magnet, 10 pcs: LKR 3,450. Chicken gyoza, pan fried, with soy sesame sauce.
+- Chick Magnet, 12 pcs: LKR 3,750. Chicken gyoza, pan fried, with soy sesame sauce.
+- Hot Chicks, 6 pcs: LKR 2,050. Spicy ginger chicken gyoza, pan fried, with soy sesame sauce.
+- Hot Chicks, 10 pcs: LKR 3,650. Spicy ginger chicken gyoza, pan fried, with soy sesame sauce.
+- Hot Chicks, 12 pcs: LKR 3,950. Spicy ginger chicken gyoza, pan fried, with soy sesame sauce.
+- Prawn Star, 6 pcs: LKR 2,150. Prawn gyoza, pan fried, with soy sesame sauce.
+- Prawn Star, 10 pcs: LKR 3,850. Prawn gyoza, pan fried, with soy sesame sauce.
+- Prawn Star, 12 pcs: LKR 4,150. Prawn gyoza, pan fried, with soy sesame sauce.
+- No Harm Vegan, Rice bowl: LKR 2,000. Veggie gyoza, 3 pieces, on rice. Our kitchen also cooks meat and seafood. Allergic to egg or milk, or strictly vegan? Ask us before you order.
+- No Harm Vegan, Noodle bowl: LKR 2,000. Veggie gyoza, 3 pieces, on noodles. Our kitchen also cooks meat and seafood. Allergic to egg or milk, or strictly vegan? Ask us before you order.
+- Chick Happens, Rice bowl: LKR 2,250. Chicken gyoza, 3 pieces, on rice.
+- Chick Happens, Noodle bowl: LKR 2,250. Chicken gyoza, 3 pieces, on noodles.
+- Prawn to Be Wild, Rice bowl: LKR 2,500. Prawn gyoza, 3 pieces, on rice.
+- Prawn to Be Wild, Noodle bowl: LKR 2,500. Prawn gyoza, 3 pieces, on noodles.
 - Wakey Wakey Americano: LKR 920
 - Love You a Latte: LKR 920
 - Flat Out Flat White: LKR 920
@@ -42,10 +42,10 @@
 - Sweet Talk Iced Condensed Milk Coffee: LKR 1,120
 - Chill, Machan Iced Coffee: LKR 1,120
 - School's Out Iced Milo: LKR 1,250
-- Passion Pop: LKR 1,120. Passion fruit and lime
-- Ginger Zinger: LKR 1,120. Ginger and lime
-- Melon Drama: LKR 1,120. Watermelon and mint
-- Bottled soft drink: LKR 250. Chilled bottled soft drink
+- Passion Pop: LKR 1,120. Passion fruit and lime.
+- Ginger Zinger: LKR 1,120. Ginger and lime.
+- Melon Drama: LKR 1,120. Watermelon and mint.
+- Bottled soft drink: LKR 250. Chilled bottled soft drink.
 
 ## Questions
 
@@ -83,7 +83,7 @@ By the box. Every box holds one filling, so keep the boxes apart if someone skip
 
 ### Do you have something without meat?
 
-Yes. Naughty Veggie dumplings and the Veg Out bowls have a vegetable filling. For allergies or strict diets, message us before you order.
+Yes. Naughty Vegan dumplings and the No Harm Vegan bowls have a vegetable filling. Our kitchen also cooks meat and seafood. Allergic to egg or milk, or strictly vegan? Ask us before you order.
 
 ### Is this the Dumplings.lk home baker in Colombo?
 
@@ -114,7 +114,7 @@ You pay the price of your food on Uber Eats, which can differ from this list, pl
 One dumpling works out at LKR 296 to 385. A box of 12 costs the least for each one.
 
 Filling | Box of 6 | Box of 10 | Box of 12
-Naughty Veggie, veggie | 308 | 325 | 296
+Naughty Vegan, veggie | 308 | 325 | 296
 Chick Magnet, chicken | 325 | 345 | 313
 Hot Chicks, spicy ginger chicken | 342 | 365 | 329
 Prawn Star, prawn | 358 | 385 | 346
@@ -182,9 +182,11 @@ Source: https://dumplings.lk/articles/what-is-gyoza.html
 
 First order? Pick chicken, our mild one. For heat, pick spicy ginger chicken. For seafood, prawn. For no meat, veggie, which also has some chilli.
 
-### Naughty Veggie
+### Naughty Vegan
 
 Vegetables, no meat, and the lowest price: 6 for LKR 1,850, 10 for LKR 3,250 and 12 for LKR 3,550. It has kochchi, the small, hot Sri Lankan chilli, so expect some heat.
+
+Our kitchen also cooks meat and seafood. Allergic to egg or milk, or strictly vegan? Ask us before you order.
 
 ### Chick Magnet
 
@@ -230,7 +232,7 @@ A bowl and a drink, or a box of 10, is dinner for one. No plate, no pan, no shar
 You want | Order | Total
 Hungry | 10 Chick Magnet | 3,450
 Warm rice | Chick Happens rice bowl and a Passion Pop | 3,370
-No meat | Veg Out noodle bowl and a Ginger Zinger | 3,120
+No meat | No Harm Vegan noodle bowl and a Ginger Zinger | 3,120
 Light | 6 Chick Magnet and a bottled soft drink | 2,200
 
 Totals are in LKR from our menu, before Uber's fees. Ordered 10 and stopped at six? See how to keep and reheat the rest.
@@ -269,7 +271,7 @@ Both bowls come with 3 pan fried dumplings of one filling. The rice bowl is stea
 A bowl is LKR 2,000 to 2,500, with rice or with noodles. The filling sets the price.
 
 Bowl | Rice or noodles
-Veg Out, veggie | 2,000
+No Harm Vegan, veggie | 2,000
 Chick Happens, chicken | 2,250
 Prawn to Be Wild, prawn | 2,500
 
@@ -310,7 +312,7 @@ For lunch, a bowl each is easier than sharing: three dumplings on rice or noodle
 
 ### A children's party
 
-Chick Magnet is the mild chicken one. Keep Naughty Veggie and Hot Chicks for the grown-ups, because they have chilli. With cake on the table, three each is a fair start: 30 Chick Magnet, in two boxes of 12 and one of 6, feed ten children for LKR 9,450.
+Chick Magnet is the mild chicken one. Keep Naughty Vegan and Hot Chicks for the grown-ups, because they have chilli. With cake on the table, three each is a fair start: 30 Chick Magnet, in two boxes of 12 and one of 6, feed ten children for LKR 9,450.
 
 Let the dumplings cool a little, because the filling stays hot longer than the wrapper, and cut them up for small children. Ask the other parents about allergies, and tell us before you order.
 
@@ -341,7 +343,7 @@ Totals are in LKR for the food only. Uber Eats adds its own fees and shows them 
 
 ### With children
 
-Chick Magnet is the mild chicken one. Naughty Veggie and Hot Chicks both have chilli, so keep those for the grown-ups.
+Chick Magnet is the mild chicken one. Naughty Vegan and Hot Chicks both have chilli, so keep those for the grown-ups.
 
 ### One order or two?
 
@@ -500,12 +502,14 @@ Source: https://dumplings.lk/articles/how-to-keep-dumplings-crisp.html
 
 You can order a dinner without meat in Negombo from LKR 1,850, delivered from 11am to 11pm. We have veggie dumplings, a rice bowl and a noodle bowl. All of them have a vegetable filling.
 
+Two of the names say vegan: Naughty Vegan and No Harm Vegan. Our kitchen also cooks meat and seafood. Allergic to egg or milk, or strictly vegan? Ask us before you order.
+
 Dish | What it is | Price
-Naughty Veggie, 6 pcs | Veggie dumplings with a chilli kick | 1,850
-Naughty Veggie, 10 pcs | The same, a dinner for one | 3,250
-Naughty Veggie, 12 pcs | The same, for sharing | 3,550
-Veg Out Rice Bowl | 3 veggie dumplings on rice | 2,000
-Veg Out Noodle Bowl | 3 veggie dumplings on noodles | 2,000
+Naughty Vegan, 6 pcs | Veggie dumplings with a chilli kick | 1,850
+Naughty Vegan, 10 pcs | The same, a dinner for one | 3,250
+Naughty Vegan, 12 pcs | The same, for sharing | 3,550
+No Harm Vegan Rice Bowl | 3 veggie dumplings on rice | 2,000
+No Harm Vegan Noodle Bowl | 3 veggie dumplings on noodles | 2,000
 
 Prices are in LKR and can differ on Uber Eats, which shows the final price before you pay.
 

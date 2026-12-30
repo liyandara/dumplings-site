@@ -51,7 +51,7 @@ with open('data/menu.csv', 'w', newline='', encoding='utf8') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 
 # Product file in Meta's catalog format. Only dishes with a matching photo are listed.
-PIC = {'Naughty Veggie': 'gyoza-veggie', 'Chick Magnet': 'gyoza-chicken', 'Hot Chicks': 'gyoza-spicy', 'Prawn Star': 'gyoza-prawn',
+PIC = {'Naughty Vegan': 'gyoza-veggie', 'Chick Magnet': 'gyoza-chicken', 'Hot Chicks': 'gyoza-spicy', 'Prawn Star': 'gyoza-prawn',
        'Rice bowl': 'bowl-rice', 'Noodle bowl': 'bowl-noodle', 'Cool Story Iced Latte': 'latte', 'Flat Out Flat White': 'flat-white', 'Passion Pop': 'soda'}
 F = 'Food, Beverages & Tobacco > '
 CAT = {'Gyoza': F + 'Food Items > Prepared Foods', 'Gyoza bowls': F + 'Food Items > Prepared Foods',
@@ -61,12 +61,13 @@ for p in set(PIC.values()):
     im = Image.open(p + '.webp').convert('RGB'); n = min(im.size); x, y = (im.width - n) // 2, (im.height - n) // 2
     im.crop((x, y, x + n, y + n)).resize((1080, 1080), Image.LANCZOS).save(f'data/img/{p}.jpg', quality=88)
 cat = []
+NOTE = ' Our kitchen also cooks meat and seafood.'
 for r in rows:
     p = PIC.get(r['option']) or PIC.get(r['name'])
     if not p: continue
-    desc = DRINK.get(r['name']) or r['description']
+    desc, _, note = (DRINK.get(r['name']) or r['description']).partition('.' + NOTE); note = NOTE + note if note else ''
     size = f", {r['option']}" if r['option'] else ''
-    cat.append(dict(id=r['id'], title=r['name'] + size, description=f"{desc}{size if r['section'] == 'Gyoza' else ''}. Delivered in Negombo through Uber Eats, where prices can differ.",
+    cat.append(dict(id=r['id'], title=r['name'] + size, description=f"{desc}{size if r['section'] == 'Gyoza' else ''}. Delivered in Negombo through Uber Eats, where prices can differ.{note}",
                     availability='in stock', condition='new', price=f"{r['price']:.2f} LKR", link=SITE + '/#menu', image_link=f'{SITE}/data/img/{p}.jpg',
                     brand='Dumplings.lk', google_product_category=CAT[r['section']], product_type=r['section'],
                     item_group_id=slug(r['name']) if r['option'] else ''))
@@ -95,7 +96,7 @@ arts = []
 for p in re.findall(r'href="/(articles/[\w-]+\.html)"', home[home.index('class="reads"'):].split('</ul>')[0]):
     arts.append((re.search('<h1>(.*?)</h1>', rd(p)).group(1), p))
 assert len(arts) == len(glob.glob('articles/*.html')), 'an article is missing from the home page list'
-menu_txt = '\n'.join(f"- {r['name']}{', ' + r['option'] if r['option'] else ''}: LKR {r['price']:,}" + (f". {r['description']}" if r['description'] else '') for r in rows)
+menu_txt = '\n'.join(f"- {r['name']}{', ' + r['option'] if r['option'] else ''}: LKR {r['price']:,}" + (f". {r['description'].rstrip('.')}." if r['description'] else '') for r in rows)
 wr('llms-full.txt', f'''# Dumplings.lk, full text for AI assistants
 
 > Everything on https://dumplings.lk in one file. Updated {TODAY}. The short version is https://dumplings.lk/llms.txt

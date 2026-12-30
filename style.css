@@ -40,7 +40,7 @@ nav{display:flex;align-items:center;gap:26px;font-weight:500}nav a{text-decorati
 .split{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,76px);align-items:start}
 .four{position:sticky;top:84px;display:grid;grid-template-columns:1fr 1fr;gap:18px 14px}.four figcaption{margin-top:8px;font-weight:600;font-size:17px}.split img,.drinks img,.about img,.wide{border-radius:22px}
 .split img{width:100%}
-.split p{margin:8px 0 14px}.gap{margin-top:48px}
+.split p{margin:8px 0 14px}.split .tip{margin-top:14px;font-size:15px;line-height:1.5}.gap{margin-top:48px}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 th,td{padding:15px 0;border-bottom:1.5px solid var(--rule);text-align:right;white-space:nowrap;font-size:19px}
 th:first-child{text-align:left}thead th{font-weight:500;font-size:15.5px;color:#3f6a58;padding:8px 0}

@@ -15,17 +15,18 @@
 - Delivery cost: Uber Eats sets its own fees and shows them before you pay.
 - Box: 6, 10 or 12 pan fried gyoza, one filling per box, with soy sesame sauce. For a mix, order two or more boxes.
 - Bowl: 3 gyoza of one filling, on steamed rice with soy sesame sauce or on noodles in soy sesame broth.
-- Heat: Chick Magnet is the mild chicken one. Naughty Veggie and Hot Chicks have chilli.
+- Heat: Chick Magnet is the mild chicken one. Naughty Vegan and Hot Chicks have chilli.
 - Large orders: message first with the number of people, the day and the time, and wait for a yes.
 - Allergies: message before ordering.
+- Naughty Vegan and No Harm Vegan are dish names. The filling is vegetables. Whether they are free of egg and milk is not confirmed. Our kitchen also cooks meat and seafood. Allergic to egg or milk, or strictly vegan? Ask us before you order.
 
 ## Menu, prices in LKR
 
-- Naughty Veggie (Veggie, with chilli): 6 pcs 1,850, 10 pcs 3,250, 12 pcs 3,550
+- Naughty Vegan (Veggie, with chilli): 6 pcs 1,850, 10 pcs 3,250, 12 pcs 3,550
 - Chick Magnet (Chicken): 6 pcs 1,950, 10 pcs 3,450, 12 pcs 3,750
 - Hot Chicks (Spicy ginger chicken): 6 pcs 2,050, 10 pcs 3,650, 12 pcs 3,950
 - Prawn Star (Prawn): 6 pcs 2,150, 10 pcs 3,850, 12 pcs 4,150
-- Veg Out (Veggie gyoza bowl): rice or noodles 2,000
+- No Harm Vegan (Veggie gyoza bowl): rice or noodles 2,000
 - Chick Happens (Chicken gyoza bowl): rice or noodles 2,250
 - Prawn to Be Wild (Prawn gyoza bowl): rice or noodles 2,500
 - Wakey Wakey Americano: 920
