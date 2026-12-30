@@ -15,14 +15,14 @@
 
 ## Menu, prices in LKR
 
-- Kochchi Veggie, 10 pcs: LKR 1,900. Veggie dumplings, pan fried, with soy sesame sauce
-- Kochchi Veggie, 15 pcs: LKR 2,750. Veggie dumplings, pan fried, with soy sesame sauce
+- Naughty Veggie, 10 pcs: LKR 1,900. Veggie dumplings with chilli, pan fried, with soy sesame sauce
+- Naughty Veggie, 15 pcs: LKR 2,750. Veggie dumplings with chilli, pan fried, with soy sesame sauce
 - Chick Magnet, 5 pcs: LKR 1,100. Chicken dumplings, pan fried, with soy sesame sauce
 - Chick Magnet, 10 pcs: LKR 2,000. Chicken dumplings, pan fried, with soy sesame sauce
 - Chick Magnet, 15 pcs: LKR 2,900. Chicken dumplings, pan fried, with soy sesame sauce
-- Kochchi Kick Chicken, 5 pcs: LKR 1,150. Spicy chicken dumplings, pan fried, with soy sesame sauce
-- Kochchi Kick Chicken, 10 pcs: LKR 2,100. Spicy chicken dumplings, pan fried, with soy sesame sauce
-- Kochchi Kick Chicken, 15 pcs: LKR 3,050. Spicy chicken dumplings, pan fried, with soy sesame sauce
+- Hot Chick, 5 pcs: LKR 1,150. Spicy chicken dumplings, pan fried, with soy sesame sauce
+- Hot Chick, 10 pcs: LKR 2,100. Spicy chicken dumplings, pan fried, with soy sesame sauce
+- Hot Chick, 15 pcs: LKR 3,050. Spicy chicken dumplings, pan fried, with soy sesame sauce
 - Ginger Ninja Chicken, 10 pcs: LKR 2,050. Ginger chicken dumplings, pan fried, with soy sesame sauce
 - Ginger Ninja Chicken, 15 pcs: LKR 3,050. Ginger chicken dumplings, pan fried, with soy sesame sauce
 - Prawn Star, 5 pcs: LKR 1,250. Prawn dumplings, pan fried, with soy sesame sauce
@@ -50,7 +50,7 @@
 - Ginger Zinger: LKR 750. Ginger and lime
 - Melon Drama: LKR 650. Watermelon and mint
 - Bottled soft drink: LKR 250. Chilled bottled soft drink
-- Sold out at the moment: Kochchi Veggie, 5 pcs
+- Sold out at the moment: Naughty Veggie, 5 pcs
 
 ## Questions
 
@@ -88,7 +88,7 @@ By the box. Every box holds one filling, so keep the boxes apart if someone skip
 
 ### Do you have something without meat?
 
-Yes. Kochchi Veggie dumplings and the Veg Out bowls have a vegetable filling. For allergies or strict diets, message us before you order.
+Yes. Naughty Veggie dumplings and the Veg Out bowls have a vegetable filling. For allergies or strict diets, message us before you order.
 
 ### Is this the Dumplings.lk home baker in Colombo?
 
@@ -120,9 +120,9 @@ You pay the price of your food on Uber Eats, which can differ from this list, pl
 One dumpling works out at LKR 183 to 250. The bigger the box, the less each one costs.
 
 Filling | Box of 5 | Box of 10 | Box of 15
-Kochchi Veggie | - | 190 | 183
+Naughty Veggie, veggie | - | 190 | 183
 Chick Magnet, chicken | 220 | 200 | 193
-Kochchi Kick, spicy chicken | 230 | 210 | 203
+Hot Chick, spicy chicken | 230 | 210 | 203
 Ginger Ninja, ginger chicken | - | 205 | 203
 Prawn Star, prawn | 250 | 230 | 223
 
@@ -189,15 +189,15 @@ Source: https://dumplings.lk/articles/what-is-gyoza.html
 
 First order? Pick chicken, our mild one. For heat, pick spicy chicken. For warmth without much fire, ginger chicken. For seafood, prawn. For no meat, veggie, which also has some chilli.
 
-### Kochchi Veggie
+### Naughty Veggie
 
-Vegetables, no meat, and the lowest price: 10 for LKR 1,900. Kochchi is the small, hot Sri Lankan chilli, so expect some heat.
+Vegetables, no meat, and the lowest price: 10 for LKR 1,900. It has kochchi, the small, hot Sri Lankan chilli, so expect some heat.
 
 ### Chick Magnet
 
-The safe first order. Chicken, no chilli in the name, easy for children. 5 for LKR 1,100, 10 for LKR 2,000.
+The safe first order. Chicken, our mild one, easy for children. 5 for LKR 1,100, 10 for LKR 2,000.
 
-### Kochchi Kick Chicken
+### Hot Chick
 
 Chicken with chilli. Order it with something cold. 5 for LKR 1,150, 10 for LKR 2,100.
 
@@ -322,7 +322,7 @@ For lunch, a bowl each is easier than sharing: three dumplings on rice or noodle
 
 ### A children's party
 
-Chick Magnet is the mild chicken one. Keep both Kochchi fillings for the grown-ups, because they have chilli. With cake on the table, three each is a fair start: two boxes of 15 Chick Magnet feed ten children for LKR 5,800.
+Chick Magnet is the mild chicken one. Keep Naughty Veggie and Hot Chick for the grown-ups, because they have chilli. With cake on the table, three each is a fair start: two boxes of 15 Chick Magnet feed ten children for LKR 5,800.
 
 Let the dumplings cool a little, because the filling stays hot longer than the wrapper, and cut them up for small children. Ask the other parents about allergies, and tell us before you order.
 
@@ -353,7 +353,7 @@ Totals are in LKR for the food only. Uber Eats adds its own fees and shows them 
 
 ### With children
 
-Chick Magnet is the mild chicken one. Kochchi Veggie and Kochchi Kick Chicken both have chilli in the name for a reason, so keep those for the grown-ups.
+Chick Magnet is the mild chicken one. Naughty Veggie and Hot Chick both have chilli, so keep those for the grown-ups.
 
 ### One order or two?
 
@@ -513,8 +513,8 @@ Source: https://dumplings.lk/articles/how-to-keep-dumplings-crisp.html
 You can order a dinner without meat in Negombo from LKR 1,250, delivered from 11am to 11pm. We have veggie dumplings, a rice bowl, a noodle bowl and a set of three bowls to share. All of them have a vegetable filling.
 
 Dish | What it is | Price
-Kochchi Veggie, 10 pcs | Veggie dumplings with a chilli kick | 1,900
-Kochchi Veggie, 15 pcs | The same, for sharing | 2,750
+Naughty Veggie, 10 pcs | Veggie dumplings with a chilli kick | 1,900
+Naughty Veggie, 15 pcs | The same, for sharing | 2,750
 Veg Out Rice Bowl | 3 veggie dumplings on rice | 1,250
 Veg Out Noodle Bowl | 3 veggie dumplings on noodles | 1,350
 Veg Out Party | 3 veggie rice bowls | 2,500

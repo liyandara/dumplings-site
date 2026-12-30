@@ -5,22 +5,22 @@
  "price_note": "These are Dumplings.lk's own list prices. Uber Eats prices can differ, and Uber Eats shows the final price and its fees before you pay.",
  "items": [
   {
-   "id": "kochchi-veggie-10-pcs",
+   "id": "naughty-veggie-10-pcs",
    "section": "Dumplings",
-   "name": "Kochchi Veggie",
+   "name": "Naughty Veggie",
    "option": "10 pcs",
-   "description": "Veggie dumplings, pan fried, with soy sesame sauce",
+   "description": "Veggie dumplings with chilli, pan fried, with soy sesame sauce",
    "price": 1900,
    "price_per_piece": 190,
    "currency": "LKR",
    "available": true
   },
   {
-   "id": "kochchi-veggie-15-pcs",
+   "id": "naughty-veggie-15-pcs",
    "section": "Dumplings",
-   "name": "Kochchi Veggie",
+   "name": "Naughty Veggie",
    "option": "15 pcs",
-   "description": "Veggie dumplings, pan fried, with soy sesame sauce",
+   "description": "Veggie dumplings with chilli, pan fried, with soy sesame sauce",
    "price": 2750,
    "price_per_piece": 183,
    "currency": "LKR",
@@ -60,9 +60,9 @@
    "available": true
   },
   {
-   "id": "kochchi-kick-chicken-5-pcs",
+   "id": "hot-chick-5-pcs",
    "section": "Dumplings",
-   "name": "Kochchi Kick Chicken",
+   "name": "Hot Chick",
    "option": "5 pcs",
    "description": "Spicy chicken dumplings, pan fried, with soy sesame sauce",
    "price": 1150,
@@ -71,9 +71,9 @@
    "available": true
   },
   {
-   "id": "kochchi-kick-chicken-10-pcs",
+   "id": "hot-chick-10-pcs",
    "section": "Dumplings",
-   "name": "Kochchi Kick Chicken",
+   "name": "Hot Chick",
    "option": "10 pcs",
    "description": "Spicy chicken dumplings, pan fried, with soy sesame sauce",
    "price": 2100,
@@ -82,9 +82,9 @@
    "available": true
   },
   {
-   "id": "kochchi-kick-chicken-15-pcs",
+   "id": "hot-chick-15-pcs",
    "section": "Dumplings",
-   "name": "Kochchi Kick Chicken",
+   "name": "Hot Chick",
    "option": "15 pcs",
    "description": "Spicy chicken dumplings, pan fried, with soy sesame sauce",
    "price": 3050,

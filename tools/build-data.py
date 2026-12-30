@@ -42,7 +42,7 @@ facts = dict(name='Dumplings.lk', type='Delivery-only kitchen (cloud kitchen)', 
              website=SITE + '/', facebook='https://www.facebook.com/dumplings.lk/',
              former_uber_eats_name='Dumpling Delight - Negombo', currency='LKR',
              price_note="These are Dumplings.lk's own list prices. Uber Eats prices can differ, and Uber Eats shows the final price and its fees before you pay.",
-             sold_out=['Kochchi Veggie, 5 pcs'],
+             sold_out=['Naughty Veggie, 5 pcs'],
              not_connected_to=['The Colombo home baker who used the name Dumplings.lk around 2016', 'The @dumplings.lk Instagram account'],
              allergies='Ask on WhatsApp before ordering. Ingredient lists are not published here.', updated=str(TODAY))
 J = lambda x: json.dumps(x, ensure_ascii=False, indent=1) + '\n'
@@ -52,7 +52,7 @@ with open('data/menu.csv', 'w', newline='', encoding='utf8') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 
 # Product file in Meta's catalog format. Only dishes with a matching photo are listed.
-PIC = {'Kochchi Veggie': 'veggie', 'Chick Magnet': 'chicken', 'Kochchi Kick Chicken': 'spicy', 'Ginger Ninja Chicken': 'ginger',
+PIC = {'Naughty Veggie': 'veggie', 'Chick Magnet': 'chicken', 'Hot Chick': 'spicy', 'Ginger Ninja Chicken': 'ginger',
        'Rice bowl': 'bowl-rice', 'Noodle bowl': 'bowl-noodle', 'Cool Story Iced Latte': 'latte', 'Flat Out Flat White': 'flat-white', 'Passion Pop': 'soda'}
 F = 'Food, Beverages & Tobacco > '
 CAT = {'Dumplings': F + 'Food Items > Prepared Foods', 'Dumpling bowls': F + 'Food Items > Prepared Foods',
@@ -115,7 +115,7 @@ wr('llms-full.txt', f'''# Dumplings.lk, full text for AI assistants
 ## Menu, prices in LKR
 
 {menu_txt}
-- Sold out at the moment: Kochchi Veggie, 5 pcs
+- Sold out at the moment: Naughty Veggie, 5 pcs
 
 ## Questions
 
@@ -177,7 +177,7 @@ wr('data/index.html', f'''<!DOCTYPE html>
     <h2>Menu and prices</h2>
     <p>{facts['price_note']}</p>
     {(chr(10) + '    ').join(table(s) for s in secs)}
-    <p>Sold out at the moment: Kochchi Veggie, 5 pcs. Every box holds one filling and comes with soy sesame sauce. Every bowl has 3 dumplings of one filling.</p>
+    <p>Sold out at the moment: Naughty Veggie, 5 pcs. Every box holds one filling and comes with soy sesame sauce. Every bowl has 3 dumplings of one filling.</p>
     <h2>Questions</h2>
     {(chr(10) + '    ').join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in faq)}
     <h2>Files</h2>
