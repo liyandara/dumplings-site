@@ -81,7 +81,7 @@ class Text(HTMLParser):
         if t == 'div' or t == 'ul' and dict(a).get('class') == 'reads': s.skip += 1
         elif s.skip: return
         elif t in ('h1', 'h2', 'h3'): s.o.append('\n\n' + '#' * (int(t[1]) + 1) + ' ')
-        elif t in ('p', 'table'): s.o.append('\n\n')
+        elif t in ('p', 'table', 'figcaption'): s.o.append('\n\n')
         elif t == 'li': s.o.append('\n- ')
         elif t == 'tr': s.o.append('\n'); s.cell = 0
         elif t in ('td', 'th'): s.o.append(' | ' if s.cell else ''); s.cell += 1
