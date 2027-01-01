@@ -19,6 +19,7 @@
 - Large orders: message first with the number of people, the day and the time, and wait for a yes.
 - Allergies: message before ordering.
 - Naughty Vegan and No Harm Vegan are dish names. The filling is vegetables. Whether they are free of egg and milk is not confirmed. Our kitchen also cooks meat and seafood. Allergic to egg or milk, or strictly vegan? Ask us before you order.
+- Coffee and Milo drinks are all made with milk, except Wakey Wakey Americano. Can't have milk? Ask us before you order.
 
 ## Menu, prices in LKR
 

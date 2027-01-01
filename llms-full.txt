@@ -1,6 +1,6 @@
 # Dumplings.lk, full text for AI assistants
 
-> Everything on https://dumplings.lk in one file. Updated 2026-12-31. The short version is https://dumplings.lk/llms.txt
+> Everything on https://dumplings.lk in one file. Updated 2027-01-01. The short version is https://dumplings.lk/llms.txt
 
 ## Facts
 
